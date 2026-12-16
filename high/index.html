@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#092f36"><title>로직 링크 · 고등학교 증명 서고</title>
+<link rel="icon" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../theme/fonts.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+
+<link rel="stylesheet" href="../music.css">
+<link rel="stylesheet" href="high.css">
+</head>
+<body>
+<header>
+<a class="home" href="https://mathgenie-iasa.vercel.app/high">‹ 매스지니</a>
+<nav><a href="../">중학교판</a><button id="library">증명 서고</button><button id="sound">효과음</button><button id="sound-test" hidden>소리 확인</button></nav>
+</header>
+<p id="sound-status" role="status" hidden></p>
+<main>
+<section id="shelf">
+ <div class="intro">
+  <div><span class="kicker">고등학교 수학　 /　 증명 서고</span>
+   <h1>로직 링크</h1>
+   <p>근거를 이어 증명을 완성하고, 서고의 책을 복원하세요.</p>
+   <button id="continue" class="gold"></button>
+  </div>
+  <img src="../assets/guide.png" alt="책을 든 여우 사서">
+  <div class="total"><span>복원한 책</span><b id="done"></b><progress id="progress"></progress><small id="stars"></small></div>
+ </div>
+ <div id="subjects" role="group" aria-label="과목"></div>
+ <div class="filters">
+  <select id="unit" aria-label="단원"></select>
+  <select id="pub" aria-label="출판사"><option value="">모든 출판사</option><option>미래엔</option><option>비상교육</option></select>
+  <select id="status" aria-label="진행 상태"><option value="">전체 진행</option><option>미완성</option><option>복원 완료</option><option>다시 도전</option></select>
+  <input id="query" type="search" maxlength="80" placeholder="제목, 개념, 쪽수로 검색" aria-label="제목, 개념, 쪽수로 검색">
+ </div>
+ <div class="shelf-head"><h2 id="count" aria-live="polite"></h2><button id="clear">필터 초기화</button></div>
+ <div id="books"></div>
+ <p id="storage" role="status" hidden>이 브라우저에는 진행 상황을 저장할 수 없어요.</p>
+</section>
+<section id="game" hidden>
+ <div class="titlebar"><button id="back">‹ 서고</button><span id="tag"></span><span id="lives"></span></div>
+ <div class="mission-high">
+  <div><h2 id="title"></h2><div id="problem"></div></div>
+  <img src="../assets/guide.png" alt="">
+ </div>
+ <div id="tutorial">먼저 보관함에서 맞는 카드를 눌러 보세요. 카드를 끌어 순서를 바꾸고, 잘못 고른 카드는 눌러 돌려보내세요. <b>함정은 2장</b>입니다.</div>
+ <div id="proof-board"></div>
+ <div class="dock">
+  <div><small id="attempts"></small><div id="feedback" aria-live="polite"></div></div>
+  <div class="buttons"><button id="undo">되돌리기</button><button id="hint">힌트</button><button id="reset">다시 놓기</button><button id="check" class="gold">증명 확인</button></div>
+ </div>
+ <section id="reward" hidden>
+  <img alt="" src="../assets/reward.png"><div><h2 id="result"></h2><p id="review"></p>
+  <label>한 줄 생각 노트<input id="note" maxlength="400" placeholder="어떤 근거가 결정적이었나요?"></label>
+  <div class="buttons"><button id="retry">다시 도전</button><button id="next" class="gold">다음 증명 ›</button></div></div>
+ </section>
+</section>
+</main>
+<script type="module" src="./app.mjs"></script><script type="module" src="../music.mjs"></script>
+</body></html>

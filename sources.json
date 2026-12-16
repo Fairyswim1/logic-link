@@ -244,5 +244,1759 @@
       "모든 계산·통계 문항의 전수 수록"
     ]
   },
-  "scope": "증명 30편과 별도 작도 섹션 4편. 계산·방정식 풀이·좌표 표시·자료 정리 절차는 제거."
+  "scope": "증명 30편과 별도 작도 섹션 4편. 계산·방정식 풀이·좌표 표시·자료 정리 절차는 제거.",
+  "highSchool": {
+    "scope": "비상교육 공통수학 1·2 및 미래엔 7과목. 인쇄 쪽 기준, 원문 대신 자체 구성한 카드.",
+    "references": [
+      {
+        "id": "A1-m15-1x9dwlh",
+        "subject": "공통수학1",
+        "unit": "A1",
+        "title": "넓이를 두 번 세기",
+        "publisher": "미래엔",
+        "page": 15,
+        "pdfPage": 7
+      },
+      {
+        "id": "A1-b21-d555su",
+        "subject": "공통수학1",
+        "unit": "A1",
+        "title": "나머지까지 같은 몫",
+        "publisher": "비상교육",
+        "page": 21,
+        "pdfPage": 21
+      },
+      {
+        "id": "A1-b23-pum149",
+        "subject": "공통수학1",
+        "unit": "A1",
+        "title": "두 항등식의 지문",
+        "publisher": "비상교육",
+        "page": 23,
+        "pdfPage": 23
+      },
+      {
+        "id": "A1-b23-pum149",
+        "subject": "공통수학1",
+        "unit": "A1",
+        "title": "두 항등식의 지문",
+        "publisher": "미래엔",
+        "page": 24,
+        "pdfPage": 3
+      },
+      {
+        "id": "A1-m24-h1c8ao",
+        "subject": "공통수학1",
+        "unit": "A1",
+        "title": "사라진 계수",
+        "publisher": "미래엔",
+        "page": 24,
+        "pdfPage": 3
+      },
+      {
+        "id": "A1-b25-o75iw4",
+        "subject": "공통수학1",
+        "unit": "A1",
+        "title": "나머지가 숨은 자리",
+        "publisher": "비상교육",
+        "page": 25,
+        "pdfPage": 25
+      },
+      {
+        "id": "A1-b25-o75iw4",
+        "subject": "공통수학1",
+        "unit": "A1",
+        "title": "나머지가 숨은 자리",
+        "publisher": "미래엔",
+        "page": 27,
+        "pdfPage": 6
+      },
+      {
+        "id": "A1-m32-u9kb3e",
+        "subject": "공통수학1",
+        "unit": "A1",
+        "title": "정육면체의 여덟 조각",
+        "publisher": "미래엔",
+        "page": 32,
+        "pdfPage": 11
+      },
+      {
+        "id": "A2-b70-czp31r",
+        "subject": "공통수학1",
+        "unit": "A2",
+        "title": "세제곱근의 자취",
+        "publisher": "비상교육",
+        "page": 70,
+        "pdfPage": 70
+      },
+      {
+        "id": "A2-b70-czp31r",
+        "subject": "공통수학1",
+        "unit": "A2",
+        "title": "세제곱근의 자취",
+        "publisher": "미래엔",
+        "page": 78,
+        "pdfPage": 5
+      },
+      {
+        "id": "A2-b70-1nr57n0",
+        "subject": "공통수학1",
+        "unit": "A2",
+        "title": "허수의 계수",
+        "publisher": "비상교육",
+        "page": 70,
+        "pdfPage": 70
+      },
+      {
+        "id": "A3-b100-j1zeq1",
+        "subject": "공통수학1",
+        "unit": "A3",
+        "title": "첫 자리의 비밀 · 식",
+        "publisher": "비상교육",
+        "page": 100,
+        "pdfPage": 100
+      },
+      {
+        "id": "A3-b100-j1zeq1",
+        "subject": "공통수학1",
+        "unit": "A3",
+        "title": "첫 자리의 비밀 · 식",
+        "publisher": "미래엔",
+        "page": 110,
+        "pdfPage": 12
+      },
+      {
+        "id": "A3-b104-stp0gy",
+        "subject": "공통수학1",
+        "unit": "A3",
+        "title": "선택의 뒷면",
+        "publisher": "비상교육",
+        "page": 104,
+        "pdfPage": 104
+      },
+      {
+        "id": "A3-m110-mgm381",
+        "subject": "공통수학1",
+        "unit": "A3",
+        "title": "첫 자리의 비밀 · 선택",
+        "publisher": "미래엔",
+        "page": 110,
+        "pdfPage": 12
+      },
+      {
+        "id": "A3-m111-hkk5fh",
+        "subject": "공통수학1",
+        "unit": "A3",
+        "title": "두 명의 순서",
+        "publisher": "미래엔",
+        "page": 111,
+        "pdfPage": 13
+      },
+      {
+        "id": "A3-m113-128dfm8",
+        "subject": "공통수학1",
+        "unit": "A3",
+        "title": "파스칼의 갈래 · 식",
+        "publisher": "미래엔",
+        "page": 113,
+        "pdfPage": 15
+      },
+      {
+        "id": "A3-m113-1cproe9",
+        "subject": "공통수학1",
+        "unit": "A3",
+        "title": "파스칼의 갈래 · 분류",
+        "publisher": "미래엔",
+        "page": 113,
+        "pdfPage": 15
+      },
+      {
+        "id": "B1-m17-199wi10",
+        "subject": "공통수학2",
+        "unit": "B1",
+        "title": "황금비의 방정식",
+        "publisher": "미래엔",
+        "page": 17,
+        "pdfPage": 17
+      },
+      {
+        "id": "B1-b18-1r4bu9y",
+        "subject": "공통수학2",
+        "unit": "B1",
+        "title": "절편을 잇는 직선",
+        "publisher": "비상교육",
+        "page": 18,
+        "pdfPage": 18
+      },
+      {
+        "id": "B1-b19-ox2tr2",
+        "subject": "공통수학2",
+        "unit": "B1",
+        "title": "변하지 않는 교점",
+        "publisher": "비상교육",
+        "page": 19,
+        "pdfPage": 19
+      },
+      {
+        "id": "B1-b22-1b45gbg",
+        "subject": "공통수학2",
+        "unit": "B1",
+        "title": "평행선의 계수",
+        "publisher": "비상교육",
+        "page": 22,
+        "pdfPage": 22
+      },
+      {
+        "id": "B1-b22-1vzu0q4",
+        "subject": "공통수학2",
+        "unit": "B1",
+        "title": "직각을 만드는 계수",
+        "publisher": "비상교육",
+        "page": 22,
+        "pdfPage": 22
+      },
+      {
+        "id": "B1-m25-ijyqy9",
+        "subject": "공통수학2",
+        "unit": "B1",
+        "title": "좌표와 넓이",
+        "publisher": "미래엔",
+        "page": 25,
+        "pdfPage": 25
+      },
+      {
+        "id": "B2-b69-1gutgpp",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "합집합의 괄호",
+        "publisher": "비상교육",
+        "page": 69,
+        "pdfPage": 69
+      },
+      {
+        "id": "B2-b69-1gutgpp",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "합집합의 괄호",
+        "publisher": "미래엔",
+        "page": 71,
+        "pdfPage": 71
+      },
+      {
+        "id": "B2-b69-16xsvb8",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "교집합의 괄호",
+        "publisher": "비상교육",
+        "page": 69,
+        "pdfPage": 69
+      },
+      {
+        "id": "B2-b69-16xsvb8",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "교집합의 괄호",
+        "publisher": "미래엔",
+        "page": 71,
+        "pdfPage": 71
+      },
+      {
+        "id": "B2-b70-wcht8j",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "겹침의 분배",
+        "publisher": "비상교육",
+        "page": 70,
+        "pdfPage": 70
+      },
+      {
+        "id": "B2-b70-wcht8j",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "겹침의 분배",
+        "publisher": "미래엔",
+        "page": 72,
+        "pdfPage": 72
+      },
+      {
+        "id": "B2-b70-1qx1fv7",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "합침의 분배",
+        "publisher": "비상교육",
+        "page": 70,
+        "pdfPage": 70
+      },
+      {
+        "id": "B2-b70-1qx1fv7",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "합침의 분배",
+        "publisher": "미래엔",
+        "page": 72,
+        "pdfPage": 72
+      },
+      {
+        "id": "B2-b72-3z3lww",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "차집합의 두 얼굴",
+        "publisher": "비상교육",
+        "page": 72,
+        "pdfPage": 72
+      },
+      {
+        "id": "B2-b72-3z3lww",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "차집합의 두 얼굴",
+        "publisher": "미래엔",
+        "page": 74,
+        "pdfPage": 74
+      },
+      {
+        "id": "B2-b72-1bal4nr",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "빈틈없는 합",
+        "publisher": "비상교육",
+        "page": 72,
+        "pdfPage": 72
+      },
+      {
+        "id": "B2-b72-1bal4nr",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "빈틈없는 합",
+        "publisher": "미래엔",
+        "page": 74,
+        "pdfPage": 74
+      },
+      {
+        "id": "B2-b72-elk6j1",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "겹칠 수 없는 두 영역",
+        "publisher": "비상교육",
+        "page": 72,
+        "pdfPage": 72
+      },
+      {
+        "id": "B2-b72-elk6j1",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "겹칠 수 없는 두 영역",
+        "publisher": "미래엔",
+        "page": 74,
+        "pdfPage": 74
+      },
+      {
+        "id": "B2-b72-1grzbct",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "뒤집힌 포함",
+        "publisher": "비상교육",
+        "page": 72,
+        "pdfPage": 72
+      },
+      {
+        "id": "B2-m72-1gv0k5c",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "합집합의 흡수",
+        "publisher": "미래엔",
+        "page": 72,
+        "pdfPage": 72
+      },
+      {
+        "id": "B2-m72-16xzyqv",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "교집합의 흡수",
+        "publisher": "미래엔",
+        "page": 72,
+        "pdfPage": 72
+      },
+      {
+        "id": "B2-b73-1q9ioko",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "드모르간의 그림",
+        "publisher": "비상교육",
+        "page": 73,
+        "pdfPage": 73
+      },
+      {
+        "id": "B2-b73-1q9ioko",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "드모르간의 그림",
+        "publisher": "미래엔",
+        "page": 75,
+        "pdfPage": 75
+      },
+      {
+        "id": "B2-b73-uqktup",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "이중 여집합",
+        "publisher": "비상교육",
+        "page": 73,
+        "pdfPage": 73
+      },
+      {
+        "id": "B2-b73-1pkwefl",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "차집합 바깥",
+        "publisher": "비상교육",
+        "page": 73,
+        "pdfPage": 73
+      },
+      {
+        "id": "B2-m74-11mi7v",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "두 번 뒤집기",
+        "publisher": "미래엔",
+        "page": 74,
+        "pdfPage": 74
+      },
+      {
+        "id": "B2-b75-1tmna50",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "두 원을 피해",
+        "publisher": "비상교육",
+        "page": 75,
+        "pdfPage": 75
+      },
+      {
+        "id": "B2-m75-1p9d6g8",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "겹치지 않는 조각",
+        "publisher": "미래엔",
+        "page": 75,
+        "pdfPage": 75
+      },
+      {
+        "id": "B2-m75-1tmvk49",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "두 원의 바깥",
+        "publisher": "미래엔",
+        "page": 75,
+        "pdfPage": 75
+      },
+      {
+        "id": "B2-m76-82mrxx",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "겹침을 지우기",
+        "publisher": "미래엔",
+        "page": 76,
+        "pdfPage": 76
+      },
+      {
+        "id": "B2-b87-1u30irt",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "직사각형과 한 점",
+        "publisher": "비상교육",
+        "page": 87,
+        "pdfPage": 87
+      },
+      {
+        "id": "B2-b87-c7a1j8",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "양수의 제곱",
+        "publisher": "비상교육",
+        "page": 87,
+        "pdfPage": 87
+      },
+      {
+        "id": "B2-b88-zt0l1f",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "짝수의 뿌리",
+        "publisher": "비상교육",
+        "page": 88,
+        "pdfPage": 88
+      },
+      {
+        "id": "B2-b88-zt0l1f",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "짝수의 뿌리",
+        "publisher": "미래엔",
+        "page": 91,
+        "pdfPage": 91
+      },
+      {
+        "id": "B2-b88-1q384zg",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "곱의 짝홀",
+        "publisher": "비상교육",
+        "page": 88,
+        "pdfPage": 88
+      },
+      {
+        "id": "B2-b88-1f3lj1k",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "세 가지 나머지",
+        "publisher": "비상교육",
+        "page": 88,
+        "pdfPage": 88
+      },
+      {
+        "id": "B2-b88-1f3lj1k",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "세 가지 나머지",
+        "publisher": "미래엔",
+        "page": 91,
+        "pdfPage": 91
+      },
+      {
+        "id": "B2-b89-vrek2m",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "루트 2의 모순",
+        "publisher": "비상교육",
+        "page": 89,
+        "pdfPage": 89
+      },
+      {
+        "id": "B2-b89-vrek2m",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "루트 2의 모순",
+        "publisher": "미래엔",
+        "page": 92,
+        "pdfPage": 92
+      },
+      {
+        "id": "B2-b89-1gqurqf",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "제곱합이 영일 때",
+        "publisher": "비상교육",
+        "page": 89,
+        "pdfPage": 89
+      },
+      {
+        "id": "B2-b90-1wlso0y",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "넓이로 보는 두 평균",
+        "publisher": "비상교육",
+        "page": 90,
+        "pdfPage": 90
+      },
+      {
+        "id": "B2-b90-omu3lo",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "제곱의 방패",
+        "publisher": "비상교육",
+        "page": 90,
+        "pdfPage": 90
+      },
+      {
+        "id": "B2-b90-omu3lo",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "제곱의 방패",
+        "publisher": "미래엔",
+        "page": 93,
+        "pdfPage": 93
+      },
+      {
+        "id": "B2-b90-3xmito",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "두 쌍의 곱",
+        "publisher": "비상교육",
+        "page": 90,
+        "pdfPage": 90
+      },
+      {
+        "id": "B2-b92-1cjjj1d",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "절댓값의 삼각형",
+        "publisher": "비상교육",
+        "page": 92,
+        "pdfPage": 92
+      },
+      {
+        "id": "B2-b92-1cjjj1d",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "절댓값의 삼각형",
+        "publisher": "미래엔",
+        "page": 94,
+        "pdfPage": 94
+      },
+      {
+        "id": "B2-m92-16bkn67",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "정수를 더한 무리수",
+        "publisher": "미래엔",
+        "page": 92,
+        "pdfPage": 92
+      },
+      {
+        "id": "B2-m93-787zeu",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "합의 제곱",
+        "publisher": "미래엔",
+        "page": 93,
+        "pdfPage": 93
+      },
+      {
+        "id": "B2-m93-1w5u6os",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "두 제곱의 합",
+        "publisher": "미래엔",
+        "page": 93,
+        "pdfPage": 93
+      },
+      {
+        "id": "B2-m93-1wjestm",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "산술평균과 기하평균",
+        "publisher": "미래엔",
+        "page": 93,
+        "pdfPage": 93
+      },
+      {
+        "id": "B2-m94-1352nu3",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "역수와 원래 수",
+        "publisher": "미래엔",
+        "page": 94,
+        "pdfPage": 94
+      },
+      {
+        "id": "B2-m94-fedlum",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "기하평균과 조화평균",
+        "publisher": "미래엔",
+        "page": 94,
+        "pdfPage": 94
+      },
+      {
+        "id": "B2-m94-ptn43b",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "차의 절댓값",
+        "publisher": "미래엔",
+        "page": 94,
+        "pdfPage": 94
+      },
+      {
+        "id": "B2-m94-10hmx7d",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "절댓값의 차",
+        "publisher": "미래엔",
+        "page": 94,
+        "pdfPage": 94
+      },
+      {
+        "id": "B2-m94-b2e941",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "끝없는 소수",
+        "publisher": "미래엔",
+        "page": 94,
+        "pdfPage": 94
+      },
+      {
+        "id": "B2-m95-19rx01f",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "네 직사각형의 빈칸",
+        "publisher": "미래엔",
+        "page": 95,
+        "pdfPage": 95
+      },
+      {
+        "id": "B2-m95-icjafo",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "네 직각삼각형",
+        "publisher": "미래엔",
+        "page": 95,
+        "pdfPage": 95
+      },
+      {
+        "id": "B2-m95-lrbxfv",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "정사각형의 여분",
+        "publisher": "미래엔",
+        "page": 95,
+        "pdfPage": 95
+      },
+      {
+        "id": "B2-b96-5ubzk8",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "모두 홀수라면",
+        "publisher": "비상교육",
+        "page": 96,
+        "pdfPage": 96
+      },
+      {
+        "id": "B2-m101-vrycnz",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "루트 3의 모순",
+        "publisher": "미래엔",
+        "page": 101,
+        "pdfPage": 101
+      },
+      {
+        "id": "B2-m101-3f14hg",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "세제곱의 합",
+        "publisher": "미래엔",
+        "page": 101,
+        "pdfPage": 101
+      },
+      {
+        "id": "B2-b139-788ib8",
+        "subject": "공통수학2",
+        "unit": "B2",
+        "title": "합의 짝홀",
+        "publisher": "비상교육",
+        "page": 139,
+        "pdfPage": 139
+      },
+      {
+        "id": "B3-b103-11dif89",
+        "subject": "공통수학2",
+        "unit": "B3",
+        "title": "작은 정의역",
+        "publisher": "비상교육",
+        "page": 103,
+        "pdfPage": 103
+      },
+      {
+        "id": "C1-m16-1wtsn3h",
+        "subject": "대수",
+        "unit": "C1",
+        "title": "근호의 곱",
+        "publisher": "미래엔",
+        "page": 16,
+        "pdfPage": 16
+      },
+      {
+        "id": "C1-m16-1q45ph5",
+        "subject": "대수",
+        "unit": "C1",
+        "title": "겹친 근호",
+        "publisher": "미래엔",
+        "page": 16,
+        "pdfPage": 16
+      },
+      {
+        "id": "C1-m16-1wtspt3",
+        "subject": "대수",
+        "unit": "C1",
+        "title": "근호의 몫",
+        "publisher": "미래엔",
+        "page": 16,
+        "pdfPage": 16
+      },
+      {
+        "id": "C1-m16-5p1lim",
+        "subject": "대수",
+        "unit": "C1",
+        "title": "근호와 거듭제곱",
+        "publisher": "미래엔",
+        "page": 16,
+        "pdfPage": 16
+      },
+      {
+        "id": "C1-m17-2qidmc",
+        "subject": "대수",
+        "unit": "C1",
+        "title": "근호의 확장",
+        "publisher": "미래엔",
+        "page": 17,
+        "pdfPage": 17
+      },
+      {
+        "id": "C1-m19-1wrhbga",
+        "subject": "대수",
+        "unit": "C1",
+        "title": "양의 지수 나눗셈",
+        "publisher": "미래엔",
+        "page": 19,
+        "pdfPage": 19
+      },
+      {
+        "id": "C1-m20-12cxt6d",
+        "subject": "대수",
+        "unit": "C1",
+        "title": "음의 지수 나눗셈",
+        "publisher": "미래엔",
+        "page": 20,
+        "pdfPage": 20
+      },
+      {
+        "id": "C1-m20-18ntpu5",
+        "subject": "대수",
+        "unit": "C1",
+        "title": "곱의 음의 거듭제곱",
+        "publisher": "미래엔",
+        "page": 20,
+        "pdfPage": 20
+      },
+      {
+        "id": "C1-m20-1vj4hb0",
+        "subject": "대수",
+        "unit": "C1",
+        "title": "두 음의 지수",
+        "publisher": "미래엔",
+        "page": 20,
+        "pdfPage": 20
+      },
+      {
+        "id": "C1-m23-p7acqc",
+        "subject": "대수",
+        "unit": "C1",
+        "title": "유리수 지수의 차",
+        "publisher": "미래엔",
+        "page": 23,
+        "pdfPage": 23
+      },
+      {
+        "id": "C1-m23-1rq66qn",
+        "subject": "대수",
+        "unit": "C1",
+        "title": "곱의 유리수 거듭제곱",
+        "publisher": "미래엔",
+        "page": 23,
+        "pdfPage": 23
+      },
+      {
+        "id": "C1-m28-974b9i",
+        "subject": "대수",
+        "unit": "C1",
+        "title": "지수가 앞으로",
+        "publisher": "미래엔",
+        "page": 28,
+        "pdfPage": 28
+      },
+      {
+        "id": "C1-m30-o88rst",
+        "subject": "대수",
+        "unit": "C1",
+        "title": "서로 뒤집힌 로그",
+        "publisher": "미래엔",
+        "page": 30,
+        "pdfPage": 30
+      },
+      {
+        "id": "C1-m30-67p7bo",
+        "subject": "대수",
+        "unit": "C1",
+        "title": "두 지수의 비",
+        "publisher": "미래엔",
+        "page": 30,
+        "pdfPage": 30
+      },
+      {
+        "id": "C1-m31-16giqft",
+        "subject": "대수",
+        "unit": "C1",
+        "title": "밑과 진수의 교환",
+        "publisher": "미래엔",
+        "page": 31,
+        "pdfPage": 31
+      },
+      {
+        "id": "C2-m103-ozw3e8",
+        "subject": "대수",
+        "unit": "C2",
+        "title": "사인법칙과 현",
+        "publisher": "미래엔",
+        "page": 103,
+        "pdfPage": 103
+      },
+      {
+        "id": "C2-m111-1f507kr",
+        "subject": "대수",
+        "unit": "C2",
+        "title": "세 변과 외접원",
+        "publisher": "미래엔",
+        "page": 111,
+        "pdfPage": 111
+      },
+      {
+        "id": "C2-m111-a7zyka",
+        "subject": "대수",
+        "unit": "C2",
+        "title": "세 각과 외접원",
+        "publisher": "미래엔",
+        "page": 111,
+        "pdfPage": 111
+      },
+      {
+        "id": "C2-m112-z0ejpo",
+        "subject": "대수",
+        "unit": "C2",
+        "title": "헤론의 공식",
+        "publisher": "미래엔",
+        "page": 112,
+        "pdfPage": 112
+      },
+      {
+        "id": "C2-m116-471co5",
+        "subject": "대수",
+        "unit": "C2",
+        "title": "격자의 착시 · 닮음",
+        "publisher": "미래엔",
+        "page": 116,
+        "pdfPage": 116
+      },
+      {
+        "id": "C2-m116-1n57kft",
+        "subject": "대수",
+        "unit": "C2",
+        "title": "격자의 착시 · 코사인",
+        "publisher": "미래엔",
+        "page": 116,
+        "pdfPage": 116
+      },
+      {
+        "id": "C3-m131-p0v6wk",
+        "subject": "대수",
+        "unit": "C3",
+        "title": "이차식인 부분합",
+        "publisher": "미래엔",
+        "page": 131,
+        "pdfPage": 131
+      },
+      {
+        "id": "C3-m138-zsq6f8",
+        "subject": "대수",
+        "unit": "C3",
+        "title": "등비수열의 흔적",
+        "publisher": "미래엔",
+        "page": 138,
+        "pdfPage": 138
+      },
+      {
+        "id": "C3-m150-3f14hg",
+        "subject": "대수",
+        "unit": "C3",
+        "title": "세제곱의 합",
+        "publisher": "미래엔",
+        "page": 150,
+        "pdfPage": 150
+      },
+      {
+        "id": "C3-m150-3f14hg",
+        "subject": "대수",
+        "unit": "C3",
+        "title": "세제곱의 합",
+        "publisher": "미래엔",
+        "page": 163,
+        "pdfPage": 163
+      },
+      {
+        "id": "C3-m160-amu7px",
+        "subject": "대수",
+        "unit": "C3",
+        "title": "홀수의 층",
+        "publisher": "미래엔",
+        "page": 160,
+        "pdfPage": 160
+      },
+      {
+        "id": "C3-m161-nphh64",
+        "subject": "대수",
+        "unit": "C3",
+        "title": "제곱의 합",
+        "publisher": "미래엔",
+        "page": 161,
+        "pdfPage": 161
+      },
+      {
+        "id": "C3-m161-1t9xeck",
+        "subject": "대수",
+        "unit": "C3",
+        "title": "이웃한 수의 곱",
+        "publisher": "미래엔",
+        "page": 161,
+        "pdfPage": 161
+      },
+      {
+        "id": "C3-m161-yor4u0",
+        "subject": "대수",
+        "unit": "C3",
+        "title": "이웃한 수의 역수",
+        "publisher": "미래엔",
+        "page": 161,
+        "pdfPage": 161
+      },
+      {
+        "id": "C3-m162-1c42842",
+        "subject": "대수",
+        "unit": "C3",
+        "title": "베르누이의 부등식 · 귀납",
+        "publisher": "미래엔",
+        "page": 162,
+        "pdfPage": 162
+      },
+      {
+        "id": "C3-m162-e9vhga",
+        "subject": "대수",
+        "unit": "C3",
+        "title": "역제곱의 울타리",
+        "publisher": "미래엔",
+        "page": 162,
+        "pdfPage": 162
+      },
+      {
+        "id": "C3-m162-ng8sbz",
+        "subject": "대수",
+        "unit": "C3",
+        "title": "팩토리얼의 추월",
+        "publisher": "미래엔",
+        "page": 162,
+        "pdfPage": 162
+      },
+      {
+        "id": "C3-m164-f6j2la",
+        "subject": "대수",
+        "unit": "C3",
+        "title": "여덟 조각",
+        "publisher": "미래엔",
+        "page": 164,
+        "pdfPage": 164
+      },
+      {
+        "id": "C3-m164-1ocj7f5",
+        "subject": "대수",
+        "unit": "C3",
+        "title": "조화합의 하한",
+        "publisher": "미래엔",
+        "page": 164,
+        "pdfPage": 164
+      },
+      {
+        "id": "C3-m167-oebo8p",
+        "subject": "대수",
+        "unit": "C3",
+        "title": "세 조각",
+        "publisher": "미래엔",
+        "page": 167,
+        "pdfPage": 167
+      },
+      {
+        "id": "C3-m168-qz8n50",
+        "subject": "대수",
+        "unit": "C3",
+        "title": "두 배에 하나 더",
+        "publisher": "미래엔",
+        "page": 168,
+        "pdfPage": 168
+      },
+      {
+        "id": "D1-m40-vjxy5s",
+        "subject": "미적분Ⅰ",
+        "unit": "D1",
+        "title": "중간 높이에 닿기",
+        "publisher": "미래엔",
+        "page": 40,
+        "pdfPage": 40
+      },
+      {
+        "id": "D1-m41-1xo0wko",
+        "subject": "미적분Ⅰ",
+        "unit": "D1",
+        "title": "삼차식의 영점",
+        "publisher": "미래엔",
+        "page": 41,
+        "pdfPage": 41
+      },
+      {
+        "id": "D1-m41-1bx0ixk",
+        "subject": "미적분Ⅰ",
+        "unit": "D1",
+        "title": "사차식의 영점",
+        "publisher": "미래엔",
+        "page": 41,
+        "pdfPage": 41
+      },
+      {
+        "id": "D1-m44-15739y0",
+        "subject": "미적분Ⅰ",
+        "unit": "D1",
+        "title": "단위 구간의 근",
+        "publisher": "미래엔",
+        "page": 44,
+        "pdfPage": 44
+      },
+      {
+        "id": "D2-m62-xv0yth",
+        "subject": "미적분Ⅰ",
+        "unit": "D2",
+        "title": "미분에서 연속으로",
+        "publisher": "미래엔",
+        "page": 62,
+        "pdfPage": 62
+      },
+      {
+        "id": "D2-m63-10iq0g5",
+        "subject": "미적분Ⅰ",
+        "unit": "D2",
+        "title": "뾰족한 원점",
+        "publisher": "미래엔",
+        "page": 63,
+        "pdfPage": 63
+      },
+      {
+        "id": "D2-m63-1xpg4vd",
+        "subject": "미적분Ⅰ",
+        "unit": "D2",
+        "title": "포물선의 접힌 자리",
+        "publisher": "미래엔",
+        "page": 63,
+        "pdfPage": 63
+      },
+      {
+        "id": "D2-m72-1sf2jej",
+        "subject": "미적분Ⅰ",
+        "unit": "D2",
+        "title": "두 식의 이음새",
+        "publisher": "미래엔",
+        "page": 72,
+        "pdfPage": 72
+      },
+      {
+        "id": "D2-m82-ztollv",
+        "subject": "미적분Ⅰ",
+        "unit": "D2",
+        "title": "롤의 정리",
+        "publisher": "미래엔",
+        "page": 82,
+        "pdfPage": 82
+      },
+      {
+        "id": "D2-m83-jfvvzw",
+        "subject": "미적분Ⅰ",
+        "unit": "D2",
+        "title": "평균값 정리",
+        "publisher": "미래엔",
+        "page": 83,
+        "pdfPage": 83
+      },
+      {
+        "id": "D2-m84-4sx0gc",
+        "subject": "미적분Ⅰ",
+        "unit": "D2",
+        "title": "멈춰 있는 함수",
+        "publisher": "미래엔",
+        "page": 84,
+        "pdfPage": 84
+      },
+      {
+        "id": "D2-m85-1c4a9nb",
+        "subject": "미적분Ⅰ",
+        "unit": "D2",
+        "title": "같은 기울기의 두 함수",
+        "publisher": "미래엔",
+        "page": 85,
+        "pdfPage": 85
+      },
+      {
+        "id": "D2-m85-1c44ppx",
+        "subject": "미적분Ⅰ",
+        "unit": "D2",
+        "title": "베르누이의 부등식 · 미분",
+        "publisher": "미래엔",
+        "page": 85,
+        "pdfPage": 85
+      },
+      {
+        "id": "D2-m87-1ph2751",
+        "subject": "미적분Ⅰ",
+        "unit": "D2",
+        "title": "수평 접선과 증가",
+        "publisher": "미래엔",
+        "page": 87,
+        "pdfPage": 87
+      },
+      {
+        "id": "D2-m101-ssh1cm",
+        "subject": "미적분Ⅰ",
+        "unit": "D2",
+        "title": "삼차식의 최솟값",
+        "publisher": "미래엔",
+        "page": 101,
+        "pdfPage": 101
+      },
+      {
+        "id": "D2-m101-1ulhff9",
+        "subject": "미적분Ⅰ",
+        "unit": "D2",
+        "title": "두 정지점",
+        "publisher": "미래엔",
+        "page": 101,
+        "pdfPage": 101
+      },
+      {
+        "id": "D2-m101-1bwypyy",
+        "subject": "미적분Ⅰ",
+        "unit": "D2",
+        "title": "사차식의 바닥",
+        "publisher": "미래엔",
+        "page": 101,
+        "pdfPage": 101
+      },
+      {
+        "id": "D3-m133-1s8px78",
+        "subject": "미적분Ⅰ",
+        "unit": "D3",
+        "title": "좌우 대칭의 적분",
+        "publisher": "미래엔",
+        "page": 133,
+        "pdfPage": 133
+      },
+      {
+        "id": "D3-m133-15qwda0",
+        "subject": "미적분Ⅰ",
+        "unit": "D3",
+        "title": "원점 대칭의 적분",
+        "publisher": "미래엔",
+        "page": 133,
+        "pdfPage": 133
+      },
+      {
+        "id": "D3-m143-1hdl2z8",
+        "subject": "미적분Ⅰ",
+        "unit": "D3",
+        "title": "두 그래프 사이",
+        "publisher": "미래엔",
+        "page": 143,
+        "pdfPage": 143
+      },
+      {
+        "id": "E1-m34-buwud4",
+        "subject": "미적분Ⅱ",
+        "unit": "E1",
+        "title": "수렴의 필요조건",
+        "publisher": "미래엔",
+        "page": 34,
+        "pdfPage": 34
+      },
+      {
+        "id": "E1-m34-lqod9j",
+        "subject": "미적분Ⅱ",
+        "unit": "E1",
+        "title": "사라지지 않는 항",
+        "publisher": "미래엔",
+        "page": 34,
+        "pdfPage": 34
+      },
+      {
+        "id": "E1-m34-1wqli8b",
+        "subject": "미적분Ⅱ",
+        "unit": "E1",
+        "title": "근호 뒤의 극한",
+        "publisher": "미래엔",
+        "page": 34,
+        "pdfPage": 34
+      },
+      {
+        "id": "E1-m35-e68unl",
+        "subject": "미적분Ⅱ",
+        "unit": "E1",
+        "title": "조화급수의 묶음",
+        "publisher": "미래엔",
+        "page": 35,
+        "pdfPage": 35
+      },
+      {
+        "id": "E1-m40-ch1bh",
+        "subject": "미적분Ⅱ",
+        "unit": "E1",
+        "title": "무한히 이어지는 9",
+        "publisher": "미래엔",
+        "page": 40,
+        "pdfPage": 40
+      },
+      {
+        "id": "E2-m59-1y1b8bn",
+        "subject": "미적분Ⅱ",
+        "unit": "E2",
+        "title": "지수함수의 첫 기울기",
+        "publisher": "미래엔",
+        "page": 59,
+        "pdfPage": 59
+      },
+      {
+        "id": "E2-m65-198b8zd",
+        "subject": "미적분Ⅱ",
+        "unit": "E2",
+        "title": "코사인의 배각",
+        "publisher": "미래엔",
+        "page": 65,
+        "pdfPage": 65
+      },
+      {
+        "id": "E2-m65-878wkl",
+        "subject": "미적분Ⅱ",
+        "unit": "E2",
+        "title": "사인의 배각",
+        "publisher": "미래엔",
+        "page": 65,
+        "pdfPage": 65
+      },
+      {
+        "id": "E2-m66-17nsv9",
+        "subject": "미적분Ⅱ",
+        "unit": "E2",
+        "title": "탄젠트의 덧셈",
+        "publisher": "미래엔",
+        "page": 66,
+        "pdfPage": 66
+      },
+      {
+        "id": "E2-m66-17pox4",
+        "subject": "미적분Ⅱ",
+        "unit": "E2",
+        "title": "탄젠트의 뺄셈",
+        "publisher": "미래엔",
+        "page": 66,
+        "pdfPage": 66
+      },
+      {
+        "id": "E2-m66-17p6gl",
+        "subject": "미적분Ⅱ",
+        "unit": "E2",
+        "title": "탄젠트의 배각",
+        "publisher": "미래엔",
+        "page": 66,
+        "pdfPage": 66
+      },
+      {
+        "id": "E2-m67-1zn0xd",
+        "subject": "미적분Ⅱ",
+        "unit": "E2",
+        "title": "세 탄젠트의 균형",
+        "publisher": "미래엔",
+        "page": 67,
+        "pdfPage": 67
+      },
+      {
+        "id": "E2-m68-uxsgiv",
+        "subject": "미적분Ⅱ",
+        "unit": "E2",
+        "title": "현의 길이와 각의 차",
+        "publisher": "미래엔",
+        "page": 68,
+        "pdfPage": 68
+      },
+      {
+        "id": "E2-m82-1w03ydl",
+        "subject": "미적분Ⅱ",
+        "unit": "E2",
+        "title": "시컨트의 제곱",
+        "publisher": "미래엔",
+        "page": 82,
+        "pdfPage": 82
+      },
+      {
+        "id": "E2-m82-8e7pit",
+        "subject": "미적분Ⅱ",
+        "unit": "E2",
+        "title": "코시컨트의 제곱",
+        "publisher": "미래엔",
+        "page": 82,
+        "pdfPage": 82
+      },
+      {
+        "id": "E2-m114-o6jm67",
+        "subject": "미적분Ⅱ",
+        "unit": "E2",
+        "title": "지수함수의 접선",
+        "publisher": "미래엔",
+        "page": 114,
+        "pdfPage": 114
+      },
+      {
+        "id": "E2-m114-11awci9",
+        "subject": "미적분Ⅱ",
+        "unit": "E2",
+        "title": "로그와 제곱",
+        "publisher": "미래엔",
+        "page": 114,
+        "pdfPage": 114
+      },
+      {
+        "id": "E2-m114-pq07xk",
+        "subject": "미적분Ⅱ",
+        "unit": "E2",
+        "title": "코사인보다 한 걸음",
+        "publisher": "미래엔",
+        "page": 114,
+        "pdfPage": 114
+      },
+      {
+        "id": "E2-m114-879wpb",
+        "subject": "미적분Ⅱ",
+        "unit": "E2",
+        "title": "사인의 상한",
+        "publisher": "미래엔",
+        "page": 114,
+        "pdfPage": 114
+      },
+      {
+        "id": "E2-m114-1yjbowp",
+        "subject": "미적분Ⅱ",
+        "unit": "E2",
+        "title": "첫 사분면의 차",
+        "publisher": "미래엔",
+        "page": 114,
+        "pdfPage": 114
+      },
+      {
+        "id": "E2-m114-1s14683",
+        "subject": "미적분Ⅱ",
+        "unit": "E2",
+        "title": "사인을 가두는 직선",
+        "publisher": "미래엔",
+        "page": 114,
+        "pdfPage": 114
+      },
+      {
+        "id": "E3-m138-3ndgmx",
+        "subject": "미적분Ⅱ",
+        "unit": "E3",
+        "title": "일차식의 치환",
+        "publisher": "미래엔",
+        "page": 138,
+        "pdfPage": 138
+      },
+      {
+        "id": "E3-m164-12qk9va",
+        "subject": "미적분Ⅱ",
+        "unit": "E3",
+        "title": "구슬을 관통한 구멍",
+        "publisher": "미래엔",
+        "page": 164,
+        "pdfPage": 164
+      },
+      {
+        "id": "F1-m30-1715hmj",
+        "subject": "확률과 통계",
+        "unit": "F1",
+        "title": "이항계수 전부 더하기",
+        "publisher": "미래엔",
+        "page": 30,
+        "pdfPage": 30
+      },
+      {
+        "id": "F1-m30-bq34fd",
+        "subject": "확률과 통계",
+        "unit": "F1",
+        "title": "세 갈래의 합",
+        "publisher": "미래엔",
+        "page": 30,
+        "pdfPage": 30
+      },
+      {
+        "id": "F1-m30-ruq7lx",
+        "subject": "확률과 통계",
+        "unit": "F1",
+        "title": "번갈아 지워지는 합",
+        "publisher": "미래엔",
+        "page": 30,
+        "pdfPage": 30
+      },
+      {
+        "id": "F1-m30-1rshxoo",
+        "subject": "확률과 통계",
+        "unit": "F1",
+        "title": "부호와 두 배",
+        "publisher": "미래엔",
+        "page": 30,
+        "pdfPage": 30
+      },
+      {
+        "id": "F1-m31-mf7n8r",
+        "subject": "확률과 통계",
+        "unit": "F1",
+        "title": "하키 스틱 패턴",
+        "publisher": "미래엔",
+        "page": 31,
+        "pdfPage": 31
+      },
+      {
+        "id": "F2-m62-gt3zdo",
+        "subject": "확률과 통계",
+        "unit": "F2",
+        "title": "조건을 뒤집는 법",
+        "publisher": "미래엔",
+        "page": 62,
+        "pdfPage": 62
+      },
+      {
+        "id": "G2-m61-1jzxhro",
+        "subject": "기하",
+        "unit": "G2",
+        "title": "같은 평면의 두 자취",
+        "publisher": "미래엔",
+        "page": 61,
+        "pdfPage": 61
+      },
+      {
+        "id": "G2-m61-113us2",
+        "subject": "기하",
+        "unit": "G2",
+        "title": "평면의 직선",
+        "publisher": "미래엔",
+        "page": 61,
+        "pdfPage": 61
+      },
+      {
+        "id": "G2-m61-eihgvg",
+        "subject": "기하",
+        "unit": "G2",
+        "title": "교선과 나란히",
+        "publisher": "미래엔",
+        "page": 61,
+        "pdfPage": 61
+      },
+      {
+        "id": "G2-m61-16h86yg",
+        "subject": "기하",
+        "unit": "G2",
+        "title": "두 방향의 조건",
+        "publisher": "미래엔",
+        "page": 61,
+        "pdfPage": 61
+      },
+      {
+        "id": "G2-m62-7xg9ff",
+        "subject": "기하",
+        "unit": "G2",
+        "title": "세 평면의 연결",
+        "publisher": "미래엔",
+        "page": 62,
+        "pdfPage": 62
+      },
+      {
+        "id": "G2-m63-1qma7xq",
+        "subject": "기하",
+        "unit": "G2",
+        "title": "두 직선만으로 충분한 이유",
+        "publisher": "미래엔",
+        "page": 63,
+        "pdfPage": 63
+      },
+      {
+        "id": "G2-m64-5yzper",
+        "subject": "기하",
+        "unit": "G2",
+        "title": "정사면체의 꼬인 모서리",
+        "publisher": "미래엔",
+        "page": 64,
+        "pdfPage": 64
+      },
+      {
+        "id": "G2-m64-1ddzuo",
+        "subject": "기하",
+        "unit": "G2",
+        "title": "정육면체의 단면",
+        "publisher": "미래엔",
+        "page": 64,
+        "pdfPage": 64
+      },
+      {
+        "id": "G2-m66-m2bb25",
+        "subject": "기하",
+        "unit": "G2",
+        "title": "삼수선의 첫 방향",
+        "publisher": "미래엔",
+        "page": 66,
+        "pdfPage": 66
+      },
+      {
+        "id": "G2-m67-19buec0",
+        "subject": "기하",
+        "unit": "G2",
+        "title": "삼수선의 둘째 방향",
+        "publisher": "미래엔",
+        "page": 67,
+        "pdfPage": 67
+      },
+      {
+        "id": "G2-m67-oxgbcz",
+        "subject": "기하",
+        "unit": "G2",
+        "title": "삼수선의 셋째 방향",
+        "publisher": "미래엔",
+        "page": 67,
+        "pdfPage": 67
+      },
+      {
+        "id": "G2-m70-1kbc027",
+        "subject": "기하",
+        "unit": "G2",
+        "title": "수선을 품은 평면",
+        "publisher": "미래엔",
+        "page": 70,
+        "pdfPage": 70
+      },
+      {
+        "id": "G2-m70-1h1zlzg",
+        "subject": "기하",
+        "unit": "G2",
+        "title": "교선에 내린 수선",
+        "publisher": "미래엔",
+        "page": 70,
+        "pdfPage": 70
+      },
+      {
+        "id": "G3-m108-oqkt65",
+        "subject": "기하",
+        "unit": "G3",
+        "title": "제자리로 돌아오는 합",
+        "publisher": "미래엔",
+        "page": 108,
+        "pdfPage": 108
+      },
+      {
+        "id": "G3-m112-1a301a4",
+        "subject": "기하",
+        "unit": "G3",
+        "title": "길이만 바꾸기",
+        "publisher": "미래엔",
+        "page": 112,
+        "pdfPage": 112
+      },
+      {
+        "id": "G3-m114-au3lj3",
+        "subject": "기하",
+        "unit": "G3",
+        "title": "두 벡터의 배율",
+        "publisher": "미래엔",
+        "page": 114,
+        "pdfPage": 114
+      },
+      {
+        "id": "G3-m114-vkneyi",
+        "subject": "기하",
+        "unit": "G3",
+        "title": "상자 위의 중점",
+        "publisher": "미래엔",
+        "page": 114,
+        "pdfPage": 114
+      },
+      {
+        "id": "G3-m115-15w8n6d",
+        "subject": "기하",
+        "unit": "G3",
+        "title": "세 점을 잇는 비",
+        "publisher": "미래엔",
+        "page": 115,
+        "pdfPage": 115
+      },
+      {
+        "id": "G3-m124-rpb5kf",
+        "subject": "기하",
+        "unit": "G3",
+        "title": "무게중심의 위치",
+        "publisher": "미래엔",
+        "page": 124,
+        "pdfPage": 124
+      },
+      {
+        "id": "G3-m124-1oujtja",
+        "subject": "기하",
+        "unit": "G3",
+        "title": "균형점의 합",
+        "publisher": "미래엔",
+        "page": 124,
+        "pdfPage": 124
+      },
+      {
+        "id": "G3-m124-1m4sszs",
+        "subject": "기하",
+        "unit": "G3",
+        "title": "중심을 관통하는 선",
+        "publisher": "미래엔",
+        "page": 124,
+        "pdfPage": 124
+      },
+      {
+        "id": "G3-m137-kxddh",
+        "subject": "기하",
+        "unit": "G3",
+        "title": "합벡터의 제곱",
+        "publisher": "미래엔",
+        "page": 137,
+        "pdfPage": 137
+      },
+      {
+        "id": "G3-m137-ya5j04",
+        "subject": "기하",
+        "unit": "G3",
+        "title": "차벡터의 제곱",
+        "publisher": "미래엔",
+        "page": 137,
+        "pdfPage": 137
+      },
+      {
+        "id": "G3-m137-1rlnq44",
+        "subject": "기하",
+        "unit": "G3",
+        "title": "내적의 합차",
+        "publisher": "미래엔",
+        "page": 137,
+        "pdfPage": 137
+      },
+      {
+        "id": "G3-m142-fboytf",
+        "subject": "기하",
+        "unit": "G3",
+        "title": "사면체의 마지막 직각",
+        "publisher": "미래엔",
+        "page": 142,
+        "pdfPage": 142
+      },
+      {
+        "id": "G3-m142-vq11zg",
+        "subject": "기하",
+        "unit": "G3",
+        "title": "정사면체의 내적",
+        "publisher": "미래엔",
+        "page": 142,
+        "pdfPage": 142
+      }
+    ],
+    "prerequisites": "각 단원의 정의와 선행 정리. 주어진 가정과 결론 구별.",
+    "goal": "근거의 선후 관계를 파악하고 오류를 설명한다.",
+    "misconceptions": "예시를 일반화하기, 역과 대우의 혼동, 정의역 및 부호 조건 누락 등. high/errors.mjs 참조."
+  }
 }

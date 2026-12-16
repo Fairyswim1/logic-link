@@ -2,659 +2,674 @@ TAP version 13
 # Subtest: book-14 solvable, dependencies resolve, extras rejected
 ok 1 - book-14 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 4.4456
+  duration_ms: 4.5508
   ...
 # Subtest: book-15 solvable, dependencies resolve, extras rejected
 ok 2 - book-15 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.486
+  duration_ms: 0.522
   ...
 # Subtest: book-16 solvable, dependencies resolve, extras rejected
 ok 3 - book-16 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.4229
+  duration_ms: 0.4306
   ...
 # Subtest: book-17 solvable, dependencies resolve, extras rejected
 ok 4 - book-17 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.531
+  duration_ms: 0.3618
   ...
 # Subtest: book-58 solvable, dependencies resolve, extras rejected
 ok 5 - book-58 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.4653
+  duration_ms: 0.2755
   ...
 # Subtest: book-59 solvable, dependencies resolve, extras rejected
 ok 6 - book-59 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.2873
+  duration_ms: 0.1867
   ...
 # Subtest: book-23 solvable, dependencies resolve, extras rejected
 ok 7 - book-23 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.3232
+  duration_ms: 0.3355
   ...
 # Subtest: book-26 solvable, dependencies resolve, extras rejected
 ok 8 - book-26 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.1951
+  duration_ms: 0.1459
   ...
 # Subtest: book-28 solvable, dependencies resolve, extras rejected
 ok 9 - book-28 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.586
+  duration_ms: 0.459
   ...
 # Subtest: book-29 solvable, dependencies resolve, extras rejected
 ok 10 - book-29 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 1.6565
+  duration_ms: 0.4338
   ...
 # Subtest: book-30 solvable, dependencies resolve, extras rejected
 ok 11 - book-30 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.3412
+  duration_ms: 0.252
   ...
 # Subtest: book-31 solvable, dependencies resolve, extras rejected
 ok 12 - book-31 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.2023
+  duration_ms: 0.1201
   ...
 # Subtest: book-32 solvable, dependencies resolve, extras rejected
 ok 13 - book-32 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.169
+  duration_ms: 0.0985
   ...
 # Subtest: book-33 solvable, dependencies resolve, extras rejected
 ok 14 - book-33 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.152
+  duration_ms: 0.124
   ...
 # Subtest: book-34 solvable, dependencies resolve, extras rejected
 ok 15 - book-34 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.1684
+  duration_ms: 0.1402
   ...
 # Subtest: book-35 solvable, dependencies resolve, extras rejected
 ok 16 - book-35 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.1491
+  duration_ms: 0.0848
   ...
 # Subtest: book-36 solvable, dependencies resolve, extras rejected
 ok 17 - book-36 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.1477
+  duration_ms: 0.0825
   ...
 # Subtest: book-38 solvable, dependencies resolve, extras rejected
 ok 18 - book-38 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.1459
+  duration_ms: 0.093
   ...
 # Subtest: book-39 solvable, dependencies resolve, extras rejected
 ok 19 - book-39 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.1437
+  duration_ms: 0.0791
   ...
 # Subtest: book-47 solvable, dependencies resolve, extras rejected
 ok 20 - book-47 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.1401
+  duration_ms: 0.0779
   ...
 # Subtest: book-49 solvable, dependencies resolve, extras rejected
 ok 21 - book-49 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.1504
+  duration_ms: 0.0797
   ...
 # Subtest: book-50 solvable, dependencies resolve, extras rejected
 ok 22 - book-50 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.1426
+  duration_ms: 0.0831
   ...
 # Subtest: book-51 solvable, dependencies resolve, extras rejected
 ok 23 - book-51 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.1334
+  duration_ms: 0.0725
   ...
 # Subtest: book-52 solvable, dependencies resolve, extras rejected
 ok 24 - book-52 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.1559
+  duration_ms: 0.0945
   ...
 # Subtest: book-53 solvable, dependencies resolve, extras rejected
 ok 25 - book-53 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.1469
+  duration_ms: 0.0801
   ...
 # Subtest: book-54 solvable, dependencies resolve, extras rejected
 ok 26 - book-54 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.1293
+  duration_ms: 0.076
   ...
 # Subtest: book-55 solvable, dependencies resolve, extras rejected
 ok 27 - book-55 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.1284
+  duration_ms: 0.1141
   ...
 # Subtest: book-56 solvable, dependencies resolve, extras rejected
 ok 28 - book-56 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.1435
+  duration_ms: 0.2108
   ...
 # Subtest: book-63 solvable, dependencies resolve, extras rejected
 ok 29 - book-63 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.1479
+  duration_ms: 0.1717
   ...
 # Subtest: book-64 solvable, dependencies resolve, extras rejected
 ok 30 - book-64 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.1457
+  duration_ms: 0.1406
   ...
 # Subtest: book-11 solvable, dependencies resolve, extras rejected
 ok 31 - book-11 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.1691
+  duration_ms: 0.1652
   ...
 # Subtest: book-12 solvable, dependencies resolve, extras rejected
 ok 32 - book-12 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.1634
+  duration_ms: 0.1729
   ...
 # Subtest: book-13 solvable, dependencies resolve, extras rejected
 ok 33 - book-13 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.157
+  duration_ms: 0.1537
   ...
 # Subtest: book-57 solvable, dependencies resolve, extras rejected
 ok 34 - book-57 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.1736
+  duration_ms: 0.1877
   ...
 # Subtest: proof-note-1 solvable, dependencies resolve, extras rejected
 ok 35 - proof-note-1 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.1532
+  duration_ms: 0.1594
   ...
 # Subtest: proof-note-2 solvable, dependencies resolve, extras rejected
 ok 36 - proof-note-2 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.1494
+  duration_ms: 0.1611
   ...
 # Subtest: proof-note-3 solvable, dependencies resolve, extras rejected
 ok 37 - proof-note-3 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.1313
+  duration_ms: 0.1496
   ...
 # Subtest: proof-note-4 solvable, dependencies resolve, extras rejected
 ok 38 - proof-note-4 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.1855
+  duration_ms: 0.1337
   ...
 # Subtest: proof-note-5 solvable, dependencies resolve, extras rejected
 ok 39 - proof-note-5 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.1745
+  duration_ms: 0.1706
   ...
 # Subtest: proof-note-6 solvable, dependencies resolve, extras rejected
 ok 40 - proof-note-6 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.1432
+  duration_ms: 0.1598
   ...
 # Subtest: proof-note-7 solvable, dependencies resolve, extras rejected
 ok 41 - proof-note-7 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.1317
+  duration_ms: 0.1557
   ...
 # Subtest: proof-note-8 solvable, dependencies resolve, extras rejected
 ok 42 - proof-note-8 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.1024
+  duration_ms: 0.1886
   ...
 # Subtest: proof-note-9 solvable, dependencies resolve, extras rejected
 ok 43 - proof-note-9 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.0787
+  duration_ms: 0.1286
   ...
 # Subtest: proof-note-10 solvable, dependencies resolve, extras rejected
 ok 44 - proof-note-10 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.102
+  duration_ms: 0.1669
   ...
 # Subtest: proof-note-11 solvable, dependencies resolve, extras rejected
 ok 45 - proof-note-11 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.4249
+  duration_ms: 0.4045
   ...
 # Subtest: proof-note-12 solvable, dependencies resolve, extras rejected
 ok 46 - proof-note-12 solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.1952
+  duration_ms: 0.1529
   ...
 # Subtest: practice-proof solvable, dependencies resolve, extras rejected
 ok 47 - practice-proof solvable, dependencies resolve, extras rejected
   ---
-  duration_ms: 0.4277
+  duration_ms: 0.1478
   ...
 # Subtest: Independent premises accept a genuinely different order
 ok 48 - Independent premises accept a genuinely different order
   ---
-  duration_ms: 1.428
+  duration_ms: 2.442
   ...
 # Subtest: Conclusion-first strategy fails although all proof cards are true
 ok 49 - Conclusion-first strategy fails although all proof cards are true
   ---
-  duration_ms: 0.2339
+  duration_ms: 0.3447
   ...
 # Subtest: Three checks have a cost; retry and hint rewards differ
 ok 50 - Three checks have a cost; retry and hint rewards differ
   ---
-  duration_ms: 1.0123
+  duration_ms: 1.1399
   ...
 # Subtest: Move preserves each card once, supports inserting and returning
 ok 51 - Move preserves each card once, supports inserting and returning
   ---
-  duration_ms: 0.2995
+  duration_ms: 0.3633
   ...
 # Subtest: Independent assessment never counts retry, hint, or duplicate tasks
 ok 52 - Independent assessment never counts retry, hint, or duplicate tasks
   ---
-  duration_ms: 3.4549
+  duration_ms: 4.684
   ...
 # Subtest: Tutorial storage stays independent of progress and notes
 ok 53 - Tutorial storage stays independent of progress and notes
   ---
-  duration_ms: 0.8783
+  duration_ms: 0.9599
   ...
 # Subtest: Isosceles and tangent proof facts checked by coordinates
 ok 54 - Isosceles and tangent proof facts checked by coordinates
   ---
-  duration_ms: 0.3045
+  duration_ms: 0.3119
   ...
 # Subtest: Coverage and generated assets are standalone
 ok 55 - Coverage and generated assets are standalone
   ---
-  duration_ms: 10.023
+  duration_ms: 12.6068
   ...
 # Subtest: Proof and construction only; retired numeric exercises absent
 ok 56 - Proof and construction only; retired numeric exercises absent
   ---
-  duration_ms: 0.4798
+  duration_ms: 0.5716
   ...
 # Subtest: Ddclass insert indexes work for every source and destination in both lists
 ok 57 - Ddclass insert indexes work for every source and destination in both lists
   ---
-  duration_ms: 1.7462
+  duration_ms: 1.788
   ...
 # Subtest: book-14 has geometry that satisfies its marked conditions
 ok 58 - book-14 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 5.1177
+  duration_ms: 4.9066
   ...
 # Subtest: book-15 has geometry that satisfies its marked conditions
 ok 59 - book-15 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 2.1266
+  duration_ms: 2.4133
   ...
 # Subtest: book-16 has geometry that satisfies its marked conditions
 ok 60 - book-16 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.5591
+  duration_ms: 0.5227
   ...
 # Subtest: book-17 has geometry that satisfies its marked conditions
 ok 61 - book-17 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.8199
+  duration_ms: 0.8414
   ...
 # Subtest: book-58 has geometry that satisfies its marked conditions
 ok 62 - book-58 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.8646
+  duration_ms: 0.8304
   ...
 # Subtest: book-59 has geometry that satisfies its marked conditions
 ok 63 - book-59 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 1.6402
+  duration_ms: 7.9305
   ...
 # Subtest: book-23 has geometry that satisfies its marked conditions
 ok 64 - book-23 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.7655
+  duration_ms: 0.803
   ...
 # Subtest: book-26 has geometry that satisfies its marked conditions
 ok 65 - book-26 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.7752
+  duration_ms: 0.4427
   ...
 # Subtest: book-28 has geometry that satisfies its marked conditions
 ok 66 - book-28 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 1.1047
+  duration_ms: 0.9551
   ...
 # Subtest: book-29 has geometry that satisfies its marked conditions
 ok 67 - book-29 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 1.7551
+  duration_ms: 1.6898
   ...
 # Subtest: book-30 has geometry that satisfies its marked conditions
 ok 68 - book-30 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.5264
+  duration_ms: 0.6779
   ...
 # Subtest: book-31 has geometry that satisfies its marked conditions
 ok 69 - book-31 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.5266
+  duration_ms: 0.652
   ...
 # Subtest: book-32 has geometry that satisfies its marked conditions
 ok 70 - book-32 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.6548
+  duration_ms: 0.582
   ...
 # Subtest: book-33 has geometry that satisfies its marked conditions
 ok 71 - book-33 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.6256
+  duration_ms: 0.5094
   ...
 # Subtest: book-34 has geometry that satisfies its marked conditions
 ok 72 - book-34 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.3825
+  duration_ms: 0.4128
   ...
 # Subtest: book-35 has geometry that satisfies its marked conditions
 ok 73 - book-35 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.4505
+  duration_ms: 0.3878
   ...
 # Subtest: book-36 has geometry that satisfies its marked conditions
 ok 74 - book-36 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.4264
+  duration_ms: 0.4409
   ...
 # Subtest: book-38 has geometry that satisfies its marked conditions
 ok 75 - book-38 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.4735
+  duration_ms: 0.4478
   ...
 # Subtest: book-39 has geometry that satisfies its marked conditions
 ok 76 - book-39 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.8655
+  duration_ms: 0.7758
   ...
 # Subtest: book-47 has geometry that satisfies its marked conditions
 ok 77 - book-47 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.6637
+  duration_ms: 0.9372
   ...
 # Subtest: book-49 has geometry that satisfies its marked conditions
 ok 78 - book-49 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.5967
+  duration_ms: 1.1593
   ...
 # Subtest: book-50 has geometry that satisfies its marked conditions
 ok 79 - book-50 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.5381
+  duration_ms: 0.6225
   ...
 # Subtest: book-51 has geometry that satisfies its marked conditions
 ok 80 - book-51 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.8093
+  duration_ms: 0.8314
   ...
 # Subtest: book-52 has geometry that satisfies its marked conditions
 ok 81 - book-52 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.7314
+  duration_ms: 1.3617
   ...
 # Subtest: book-53 has geometry that satisfies its marked conditions
 ok 82 - book-53 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.496
+  duration_ms: 0.7626
   ...
 # Subtest: book-54 has geometry that satisfies its marked conditions
 ok 83 - book-54 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.7349
+  duration_ms: 0.8751
   ...
 # Subtest: book-55 has geometry that satisfies its marked conditions
 ok 84 - book-55 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 1.1822
+  duration_ms: 1.3418
   ...
 # Subtest: book-56 has geometry that satisfies its marked conditions
 ok 85 - book-56 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.406
+  duration_ms: 0.4482
   ...
 # Subtest: book-63 has geometry that satisfies its marked conditions
 ok 86 - book-63 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.6775
+  duration_ms: 0.6873
   ...
 # Subtest: book-64 has geometry that satisfies its marked conditions
 ok 87 - book-64 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.5183
+  duration_ms: 0.4611
   ...
 # Subtest: book-11 has geometry that satisfies its marked conditions
 ok 88 - book-11 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 1.0387
+  duration_ms: 0.8132
   ...
 # Subtest: book-12 has geometry that satisfies its marked conditions
 ok 89 - book-12 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.4601
+  duration_ms: 0.3832
   ...
 # Subtest: book-13 has geometry that satisfies its marked conditions
 ok 90 - book-13 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.571
+  duration_ms: 0.5424
   ...
 # Subtest: book-57 has geometry that satisfies its marked conditions
 ok 91 - book-57 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.3263
+  duration_ms: 0.3639
   ...
 # Subtest: proof-note-1 has geometry that satisfies its marked conditions
 ok 92 - proof-note-1 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.492
+  duration_ms: 0.4696
   ...
 # Subtest: proof-note-2 has geometry that satisfies its marked conditions
 ok 93 - proof-note-2 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.3402
+  duration_ms: 0.4007
   ...
 # Subtest: proof-note-3 has geometry that satisfies its marked conditions
 ok 94 - proof-note-3 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.6627
+  duration_ms: 0.7314
   ...
 # Subtest: proof-note-4 has geometry that satisfies its marked conditions
 ok 95 - proof-note-4 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.7308
+  duration_ms: 0.7356
   ...
 # Subtest: proof-note-5 has geometry that satisfies its marked conditions
 ok 96 - proof-note-5 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.5021
+  duration_ms: 0.5174
   ...
 # Subtest: proof-note-6 has geometry that satisfies its marked conditions
 ok 97 - proof-note-6 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.4581
+  duration_ms: 0.4277
   ...
 # Subtest: proof-note-7 has geometry that satisfies its marked conditions
 ok 98 - proof-note-7 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.5052
+  duration_ms: 1.4429
   ...
 # Subtest: proof-note-8 has geometry that satisfies its marked conditions
 ok 99 - proof-note-8 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.4312
+  duration_ms: 0.6281
   ...
 # Subtest: proof-note-9 has geometry that satisfies its marked conditions
 ok 100 - proof-note-9 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.4015
+  duration_ms: 0.4943
   ...
 # Subtest: proof-note-10 has geometry that satisfies its marked conditions
 ok 101 - proof-note-10 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.9574
+  duration_ms: 1.0481
   ...
 # Subtest: proof-note-11 has geometry that satisfies its marked conditions
 ok 102 - proof-note-11 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.5439
+  duration_ms: 0.534
   ...
 # Subtest: proof-note-12 has geometry that satisfies its marked conditions
 ok 103 - proof-note-12 has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.4635
+  duration_ms: 0.4425
   ...
 # Subtest: practice-proof has geometry that satisfies its marked conditions
 ok 104 - practice-proof has geometry that satisfies its marked conditions
   ---
-  duration_ms: 0.3711
+  duration_ms: 1.1789
   ...
 # Subtest: circle-angle case diagrams place O and auxiliary diameter in the stated sectors
 ok 105 - circle-angle case diagrams place O and auxiliary diameter in the stated sectors
   ---
-  duration_ms: 1.6652
+  duration_ms: 0.8795
   ...
 # Subtest: construction dimensions are 4:5:6 and 5:4 with included 60 degrees
 ok 106 - construction dimensions are 4:5:6 and 5:4 with included 60 degrees
   ---
-  duration_ms: 0.3887
+  duration_ms: 0.3207
   ...
 # Subtest: transversal points really lie on one line
 ok 107 - transversal points really lie on one line
   ---
-  duration_ms: 0.2131
+  duration_ms: 0.2042
   ...
 # Subtest: independent tasks retain their new point names
 ok 108 - independent tasks retain their new point names
   ---
-  duration_ms: 0.7163
+  duration_ms: 2.5652
+  ...
+# Subtest: every book has a distinct address, lesson and printable math
+ok 109 - every book has a distinct address, lesson and printable math
+  ---
+  duration_ms: 223.2742
+  ...
+# Subtest: independent path enumeration for every high school proof
+ok 110 - independent path enumeration for every high school proof
+  ---
+  duration_ms: 16.2478
+  ...
+# Subtest: independent checks for induction, binomial identities and derivative bounds
+ok 111 - independent checks for induction, binomial identities and derivative bounds
+  ---
+  duration_ms: 1.9202
   ...
 # Subtest: every problem and card renders valid LaTeX without changing its original sentence
-ok 109 - every problem and card renders valid LaTeX without changing its original sentence
+ok 112 - every problem and card renders valid LaTeX without changing its original sentence
   ---
-  duration_ms: 113.8754
+  duration_ms: 111.1308
   ...
 # Subtest: fractions, powers, degrees and geometry relations use the correct notation
-ok 110 - fractions, powers, degrees and geometry relations use the correct notation
+ok 113 - fractions, powers, degrees and geometry relations use the correct notation
   ---
-  duration_ms: 0.1851
+  duration_ms: 0.7535
   ...
 # Subtest: ordinary text is escaped and math commands cannot be injected from text
-ok 111 - ordinary text is escaped and math commands cannot be injected from text
+ok 114 - ordinary text is escaped and math commands cannot be injected from text
   ---
-  duration_ms: 0.5396
+  duration_ms: 1.0152
   ...
 # Subtest: music starts only after explicit play; loops and resumes without resetting position
-ok 112 - music starts only after explicit play; loops and resumes without resetting position
+ok 115 - music starts only after explicit play; loops and resumes without resetting position
   ---
-  duration_ms: 2.3968
+  duration_ms: 2.5364
   ...
 # Subtest: mode change preserves playing state and writes only preferences
-ok 113 - mode change preserves playing state and writes only preferences
+ok 116 - mode change preserves playing state and writes only preferences
   ---
-  duration_ms: 3.0447
+  duration_ms: 3.7693
   ...
 # Subtest: saved mode and volume load without autoplay
-ok 114 - saved mode and volume load without autoplay
+ok 117 - saved mode and volume load without autoplay
   ---
-  duration_ms: 0.4347
+  duration_ms: 0.453
   ...
 # Subtest: invalid preferences and modes cannot select arbitrary sources
-ok 115 - invalid preferences and modes cannot select arbitrary sources
+ok 118 - invalid preferences and modes cannot select arbitrary sources
   ---
-  duration_ms: 0.3871
+  duration_ms: 0.6022
   ...
 # Subtest: blocked playback exposes recovery without claiming playback
-ok 116 - blocked playback exposes recovery without claiming playback
+ok 119 - blocked playback exposes recovery without claiming playback
   ---
-  duration_ms: 0.385
+  duration_ms: 0.4864
   ...
 # Subtest: pause cancels a pending play state update
-ok 117 - pause cancels a pending play state update
+ok 120 - pause cancels a pending play state update
   ---
-  duration_ms: 0.3328
+  duration_ms: 0.3712
   ...
 # Subtest: older play completion cannot silence the newer request
-ok 118 - older play completion cannot silence the newer request
+ok 121 - older play completion cannot silence the newer request
   ---
-  duration_ms: 0.4148
+  duration_ms: 0.3591
   ...
 # Subtest: muted effects never start; enable, play and mute stop active oscillators
-ok 119 - muted effects never start; enable, play and mute stop active oscillators
+ok 122 - muted effects never start; enable, play and mute stop active oscillators
   ---
-  duration_ms: 2.8571
+  duration_ms: 2.7028
   ...
 # Subtest: preference survives new controller and test checks a generated waveform
-ok 120 - preference survives new controller and test checks a generated waveform
+ok 123 - preference survives new controller and test checks a generated waveform
   ---
-  duration_ms: 86.722
+  duration_ms: 79.0863
   ...
 # Subtest: blocked playback returns an error instead of falsely reporting enabled sound
-ok 121 - blocked playback returns an error instead of falsely reporting enabled sound
+ok 124 - blocked playback returns an error instead of falsely reporting enabled sound
   ---
-  duration_ms: 1.3744
+  duration_ms: 0.721
   ...
 # Subtest: muting while resume is pending cannot re-enable playback
-ok 122 - muting while resume is pending cannot re-enable playback
+ok 125 - muting while resume is pending cannot re-enable playback
   ---
-  duration_ms: 1.395
+  duration_ms: 0.4451
   ...
 # Subtest: unavailable storage does not prevent sound playback
-ok 123 - unavailable storage does not prevent sound playback
+ok 126 - unavailable storage does not prevent sound playback
   ---
-  duration_ms: 1.535
+  duration_ms: 0.5219
   ...
 # Subtest: first visit always starts, including an old shared off URL
-ok 124 - first visit always starts, including an old shared off URL
+ok 127 - first visit always starts, including an old shared off URL
   ---
-  duration_ms: 3.6703
+  duration_ms: 3.2038
   ...
 # Subtest: opening, abandoning, and refreshing do not mark the guide finished
-ok 125 - opening, abandoning, and refreshing do not mark the guide finished
+ok 128 - opening, abandoning, and refreshing do not mark the guide finished
   ---
-  duration_ms: 2.115
+  duration_ms: 1.4571
   ...
 # Subtest: completion and explicit skip persist per game, with a clean shareable URL
-ok 126 - completion and explicit skip persist per game, with a clean shareable URL
+ok 129 - completion and explicit skip persist per game, with a clean shareable URL
   ---
-  duration_ms: 5.2968
+  duration_ms: 4.7932
   ...
 # Subtest: old valid completion is preserved; corrupt or started records do not skip
-ok 127 - old valid completion is preserved; corrupt or started records do not skip
+ok 130 - old valid completion is preserved; corrupt or started records do not skip
   ---
-  duration_ms: 0.8926
+  duration_ms: 0.7402
   ...
 # Subtest: replay and practice never overwrite campaign or assessment records
-ok 128 - replay and practice never overwrite campaign or assessment records
+ok 131 - replay and practice never overwrite campaign or assessment records
   ---
-  duration_ms: 0.5841
+  duration_ms: 0.4914
   ...
 # Subtest: blocked local storage uses session completion without a redirect loop
-ok 129 - blocked local storage uses session completion without a redirect loop
+ok 132 - blocked local storage uses session completion without a redirect loop
   ---
-  duration_ms: 0.6689
+  duration_ms: 0.5876
   ...
 # Subtest: both storage APIs blocked: same-tab history survives reload but shared URL does not skip
-ok 130 - both storage APIs blocked: same-tab history survives reload but shared URL does not skip
+ok 133 - both storage APIs blocked: same-tab history survives reload but shared URL does not skip
   ---
-  duration_ms: 0.7123
+  duration_ms: 0.764
   ...
-1..130
-# tests 130
+1..133
+# tests 133
 # suites 0
-# pass 130
+# pass 133
 # fail 0
 # cancelled 0
 # skipped 0
 # todo 0
-# duration_ms 395.3713
+# duration_ms 543.5776

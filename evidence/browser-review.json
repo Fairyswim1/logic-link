@@ -1,7 +1,7 @@
 {
   "status": "passed",
   "checkedAt": "2026-10-30T08:16:56.552Z",
-  "sourceHash": "6097d003da068c572221d291f379955fe70c1e3da9156f48d355bfc3f0ccd78b",
+  "sourceHash": "96d811133f4d95635f5c062a3fc0bf4b6551970834674b04887c02a156d8d792",
   "screenshots": [
     "evidence/proof-desktop-v2.png",
     "evidence/proof-intro-mobile-v2.png",
@@ -22,7 +22,13 @@
     "evidence/logic-music-mobile.png",
     "evidence/logic-grades-mobile.png",
     "evidence/logic-grades-shelf.png",
-    "evidence/first-visit-mobile.png"
+    "evidence/first-visit-mobile.png",
+    "evidence/high-shelf.png",
+    "evidence/high-play.png",
+    "evidence/high-mobile.png",
+    "evidence/high-phone.png",
+    "evidence/high-mobile-win.png",
+    "evidence/high-reward.png"
   ],
   "campaign": {
     "roundsPlayed": 34,
@@ -241,5 +247,23 @@
     "mobileWidth": 390,
     "previousSourceHash": "104ec831c7e5a3c982426f61e0bc9b3c3539cfd206e9abbbebba706183b36f6b",
     "scope": "First-visit decision, isolated tutorial initialization, exit/reload and replay. Prior math and assessment browser evidence retained; existing automated suites rerun."
+  },
+  "highEdition": {
+    "sourceHash": "96d811133f4d95635f5c062a3fc0bf4b6551970834674b04887c02a156d8d792",
+    "checkedAt": "2026-12-16T03:10:12.723Z",
+    "browser": "Chrome",
+    "widths": [
+      1440,
+      390
+    ],
+    "coverage": "Shelf, actual pointer drag, tap, undo, wrong card and hint, three failures, retry, win, reload, stored note, high subject filters, 176 entries and 1184 mobile text renders. Original assessment files unchanged; previous assessment evidence retained.",
+    "screenshots": [
+      "evidence/high-shelf.png",
+      "evidence/high-play.png",
+      "evidence/high-mobile.png",
+      "evidence/high-phone.png",
+      "evidence/high-mobile-win.png",
+      "evidence/high-reward.png"
+    ]
   }
 }

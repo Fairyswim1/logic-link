@@ -26,7 +26,9 @@ test('circle-angle case diagrams place O and auxiliary diameter in the stated se
  for(const [id,expected]of [['book-52',true],['book-53',false]]){const d=diagramSpec(id),p=n=>d.points[n].xy;assert.equal(inside(p('O'),p('P'),p('A'),p('B')),expected);}
  const d=diagramSpec('book-53'),p=n=>d.points[n].xy;assert.ok(inside(p('A'),p('P'),p('R'),p('B')));
 });
-test('construction dimensions are 4:5:6 and 5:4 with included 60 degrees',()=>{
+test('construction diagrams label arbitrary lengths with the correct letters',()=>{
+ assert.deepEqual(diagramSpec('book-12').texts.map(t=>t.text),['a','c','b'])
+ assert.deepEqual(diagramSpec('book-13').texts.map(t=>t.text),['c','b'])
  const d=diagramSpec('book-12'),dist=(a,b)=>len(sub(d.points[a].xy,d.points[b].xy));near(dist('A','B')/dist('B','C'),4/6,'AB/BC');near(dist('A','C')/dist('B','C'),5/6,'AC/BC');
  const e=diagramSpec('book-13');near(len(sub(e.points.A.xy,e.points.B.xy))/len(sub(e.points.A.xy,e.points.C.xy)),5/4,'AB/AC');
 });

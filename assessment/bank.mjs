@@ -4,7 +4,7 @@ export const tasks=[
     "version": "2",
     "kind": "proof",
     "code": "9수03-09",
-    "title": "가운데로 그은 선",
+    "title": "PQ=PR이면 ∠Q=∠R",
     "problem": "PQ=PR인 △PQR에서 M은 QR의 중점입니다. ∠Q=∠R임을 보이세요.",
     "cards": [
       {
@@ -43,7 +43,7 @@ export const tasks=[
     "version": "2",
     "kind": "proof",
     "code": "9수03-09",
-    "title": "반으로 나눈 꼭지각",
+    "title": "이등변삼각형의 꼭지각의 이등분선은 밑변에 수직이다",
     "problem": "XY=XZ인 △XYZ에서 XW는 꼭지각의 이등분선이고 W는 YZ 위입니다. XW⊥YZ임을 보이세요.",
     "cards": [
       {
@@ -90,7 +90,7 @@ export const tasks=[
     "version": "2",
     "kind": "proof",
     "code": "9수03-10",
-    "title": "세 번째 수직이등분선",
+    "title": "삼각형의 세 변의 수직이등분선은 한 점에서 만난다",
     "problem": "O는 △ABC의 AB, AC의 수직이등분선의 교점입니다. O가 BC의 수직이등분선에도 놓임을 설명하세요.",
     "cards": [
       {
@@ -129,7 +129,7 @@ export const tasks=[
     "version": "2",
     "kind": "proof",
     "code": "9수03-10",
-    "title": "같은 거리의 중심",
+    "title": "JU=JV=JW",
     "problem": "J는 △KLM의 두 내각 K,L의 이등분선 교점입니다. J에서 KL,LM,MK에 내린 수선의 발이 U,V,W일 때 J가 내심임을 보이세요.",
     "cards": [
       {
@@ -168,7 +168,7 @@ export const tasks=[
     "version": "2",
     "kind": "proof",
     "code": "9수03-11",
-    "title": "같은 대각선을 가진 평행사변형",
+    "title": "두 대각선의 길이가 같은 평행사변형은 직사각형이다",
     "problem": "평행사변형 ABCD에서 AC=BD입니다. 직사각형임을 보이세요.",
     "cards": [
       {
@@ -215,7 +215,7 @@ export const tasks=[
     "version": "2",
     "kind": "proof",
     "code": "9수03-11",
-    "title": "수직으로 만나는 대각선",
+    "title": "두 대각선이 수직인 평행사변형은 마름모이다",
     "problem": "평행사변형 ABCD에서 AC⊥BD, 교점 O입니다. 마름모임을 보이세요.",
     "cards": [
       {
@@ -262,7 +262,7 @@ export const tasks=[
     "version": "2",
     "kind": "proof",
     "code": "9수03-15",
-    "title": "넓이로 연결하는 세 변",
+    "title": "p²+q²=r²",
     "problem": "직각변 p,q와 빗변 r인 합동 삼각형 4개를 한 변 p+q인 정사각형 안에 둘러 놓았습니다. 가운데는 한 변 r인 정사각형입니다. p²+q²=r²을 보이세요.",
     "cards": [
       {
@@ -301,7 +301,7 @@ export const tasks=[
     "version": "2",
     "kind": "proof",
     "code": "9수03-15",
-    "title": "높이로 나눈 두 삼각형",
+    "title": "AC²+BC²=AB²",
     "problem": "∠C=90°인 △ABC에서 C로부터 빗변 AB에 내린 수선의 발을 H라 합니다. 닮음을 이용해 AC²+BC²=AB²을 보이세요.",
     "cards": [
       {
@@ -350,7 +350,7 @@ export const tasks=[
     "version": "2",
     "kind": "proof",
     "code": "9수03-18",
-    "title": "같은 길이의 두 접선",
+    "title": "TU=TV",
     "problem": "점 T에서 원 O에 그은 두 접선의 접점은 U,V입니다. TU=TV임을 보이세요.",
     "cards": [
       {
@@ -389,7 +389,7 @@ export const tasks=[
     "version": "2",
     "kind": "proof",
     "code": "9수03-18",
-    "title": "원을 감싼 네 변",
+    "title": "AB+CD=BC+DA",
     "problem": "볼록 사각형 ABCD의 네 변이 한 원에 접합니다. AB+CD=BC+DA임을 설명하세요.",
     "cards": [
       {
@@ -429,7 +429,7 @@ export const tasks=[
     "version": "2",
     "kind": "proof",
     "code": "9수03-19",
-    "title": "한 호를 보는 두 자리",
+    "title": "∠RUS=∠RVS",
     "problem": "원 위의 U,V에서 ∠RUS와 ∠RVS가 같은 호 RS를 봅니다. 두 원주각이 같음을 보이세요.",
     "cards": [
       {
@@ -460,7 +460,7 @@ export const tasks=[
     "version": "2",
     "kind": "proof",
     "code": "9수03-19",
-    "title": "마주 보는 각의 합",
+    "title": "∠KLM+∠KNM=180°",
     "problem": "K,L,M,N이 원 위에 차례로 놓입니다. ∠KLM+∠KNM=180°임을 보이세요.",
     "cards": [
       {

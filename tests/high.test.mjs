@@ -5,18 +5,37 @@ import {start,inspect,moveCard,check,solution,nextHint,stars} from '../engine.mj
 import {mathHtml} from '../math-text-source.mjs'
 
 test('every book has a distinct address, lesson and printable math',()=>{
- assert.equal(books.length,176)
+ assert.equal(books.length,53)
  assert.equal(new Set(books.map(b=>b.id)).size,books.length)
  assert.equal(new Set(books.map(b=>b.course)).size,7)
+ assert.deepEqual(new Set(books.map(b=>b.unit)),new Set(Object.keys(units)))
+ assert.ok(!books.some(b=>b.id==='B1-b19-ox2tr2'))
  for(const b of books){
-  assert.ok(subjects[b.course]&&units[b.unit]&&b.sources.every(x=>x.page>0))
-  assert.equal(b.cards.filter(c=>!c.valid).length,2)
-  assert.ok(b.cards.length>=5)
-  for(const text of [b.problem,...b.cards.map(c=>c.text)]){
+  assert.ok(subjects[b.course]&&units[b.unit]&&b.method)
+  assert.ok(b.cards.every(c=>c.valid))
+  assert.ok(b.cards.length>=3)
+  for(const text of [b.goal,b.problem,...b.cards.flatMap(c=>[c.text,c.reason].filter(Boolean)),nextHint(b,[])]){
    assert.ok(text&&!mathHtml(text).includes('katex-error'))
+   assert.doesNotMatch(text,/미래엔|비상교육|[0-9]+쪽|\//)
    assert.equal(text.split('@').length%2,1)
   }
  }
+})
+test('high school notation in prompts, steps and hints',()=>{
+ for(const b of books){
+  const texts=[b.goal,b.problem,...b.cards.flatMap(c=>[c.text,c.reason])]
+  const order=[]
+  for(const id of solution(b)){
+   texts.push(nextHint(b,order))
+   order.push(id)
+  }
+  const content=texts.join(' ')
+  assert.doesNotMatch(content,/\\(?:binom|nmid|mathbb|exists|subseteq|notin)\b|f'_[+-]|\\vec\{[A-Z]{2}\}/,b.id)
+  if(b.unit!=='F2')assert.doesNotMatch(content,/\\mid\b/,b.id)
+  if(b.course!=='G')assert.doesNotMatch(content,/벡터|내적/,b.id)
+ }
+ assert.ok(books.some(b=>b.goal.includes('P(A\\mid B)')))
+ assert.ok(books.some(b=>b.goal.includes('{}_n\\mathrm{C}_r')))
 })
 test('independent path enumeration for every high school proof',()=>{
  for(const book of books){
@@ -34,7 +53,7 @@ test('independent path enumeration for every high school proof',()=>{
   for(const order of paths)assert.ok(inspect(book,order).ok)
   assert.ok(paths.some(p=>p.join()===solution(book).join()))
   assert.equal(inspect(book,[valid.at(-1).id]).kind,'dependency')
-  for(const card of book.cards.filter(c=>!c.valid))assert.equal(inspect(book,[card.id]).kind,'invalid')
+  for(const id of paths[0])assert.equal(inspect(book,paths[0].filter(x=>x!==id)).ok,false)
   const saved=JSON.parse(JSON.stringify(start(book)))
   let state=saved
   for(let i=0;i<3;i++)state=check(book,state)
@@ -46,17 +65,12 @@ test('independent path enumeration for every high school proof',()=>{
  }
 })
 test('independent checks for induction, binomial identities and derivative bounds',()=>{
- let fac=1,sum=0,sq=0,cube=0,h=0,s=0,t=0
+ let sq=0,cube=0,t=0
  for(let n=1;n<50;n++){
-  fac*=n;sum+=n*(n+1);sq+=n*n;cube+=n**3;h+=1/n;s+=1/n**2;t+=1/(n*(n+1))
-  assert.equal(fac>2**n,n>=4)
-  assert.equal(sum,n*(n+1)*(n+2)/3)
+  sq+=n*n;cube+=n**3;t+=1/(n*(n+1))
   assert.equal(sq,n*(n+1)*(2*n+1)/6)
   assert.equal(cube,(n*(n+1)/2)**2)
   assert.ok(Math.abs(t-n/(n+1))<1e-12)
-  if(n>=2)assert.ok(s<2-1/n&&h>2*n/(n+1))
-  assert.equal((3n**BigInt(2*n)-1n)%8n,0n)
-  assert.equal((4n**BigInt(n)-1n)%3n,0n)
   for(const x of [-2n,-1n,1n,2n]){
    let v=0n,c=1n
    for(let k=0n;k<=BigInt(n);k++){v+=c*x**k;c=c*(BigInt(n)-k)/(k+1n)}
@@ -65,8 +79,6 @@ test('independent checks for induction, binomial identities and derivative bound
  }
  for(let j=-100;j<=100;j++){
   const x=j/10
-  assert.ok(3*x**4-4*x**3+1>=0&&x*x>=Math.log(1+x*x)&&Math.exp(x)>=1+x)
-  if(x>=1)assert.ok(x**3+8*x>=7*x*x-16)
-  if(x>0)assert.ok(x>1-Math.cos(x)&&x>=Math.sin(x))
+  assert.ok(Math.exp(x)>=1+x)
  }
 })

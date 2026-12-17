@@ -3,7 +3,7 @@ export const escapeHtml=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&l
 // Original sentences remain the source of truth for drag labels, saved records and grading.
 const expression=/[A-Za-z0-9αβγ∠△⊥∥≡∽=+−×²³°′:/()\-]+/g;
 export function mathSegments(text){
- if(text.includes('@'))return text.split('@').map((chunk,i)=>i%2?{text:chunk,latex:chunk}:{text:chunk});
+ if(text.includes('@'))return text.split('@').flatMap((chunk,i)=>i%2?[{text:chunk,latex:'\\displaystyle '+chunk}]:chunk.split(/(\d+)/).map(t=>/^\d+$/.test(t)?{text:t,latex:t}:{text:t}));
  const result=[];let end=0;
  for(const m of text.matchAll(expression)){if(m.index>end)result.push({text:text.slice(end,m.index)});const raw=m[0];result.push(/[A-Za-z0-9αβγ]/.test(raw)?{text:raw,latex:toLatex(raw)}:{text:raw});end=m.index+raw.length;}
  if(end<text.length)result.push({text:text.slice(end)});return result;

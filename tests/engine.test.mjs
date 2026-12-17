@@ -1,16 +1,16 @@
 
 import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync,readdirSync} from 'node:fs';import {levels,practice} from '../levels.mjs';import {tasks} from '../assessment/bank.mjs';import {start,solution,inspect,moveCard,check,stars,recordAttempt,report,nextHint} from '../engine.mjs';import {createTutorialContext,memoryStorage} from '../tutorial-state.mjs';
 for(const l of [...levels,...tasks,practice]){
- test(l.id+' solvable, dependencies resolve, extras rejected',()=>{
+ test(l.id+' all cards required, dependencies resolve',()=>{
  const order=solution(l);assert.equal(inspect(l,order).ok,true);assert.equal(inspect(l,solution(l,true)).ok,true);
  assert.equal(new Set(l.cards.map(c=>c.id)).size,l.cards.length);
- for(const c of l.cards){assert.ok(c.text.length>0);if(!c.valid){assert.equal(inspect(l,[...order,c.id]).ok,false);assert.ok(c.reason);}}
+ for(const c of l.cards){assert.ok(c.text.length>0);assert.equal(c.valid,true);assert.equal(inspect(l,order.filter(id=>id!==c.id)).ok,false);}
  assert.equal(inspect(l,[]).ok,false);assert.equal(inspect(l,[...order,order[0]]).ok,false);assert.equal(inspect(l,[...order,'missing']).ok,false);
  for(const c of l.cards.filter(c=>c.valid&&c.requires.length)){const altered=order.filter(id=>id!==c.id);altered.unshift(c.id);assert.equal(inspect(l,altered).kind,'dependency');}
  let state=start(l,()=>.2);for(const id of order)state=moveCard(state,id,'order');state=check(l,state);assert.equal(state.won,true);assert.equal(stars(state),3);
  });
 }
-test('Independent premises accept a genuinely different order',()=>{const l=levels.find(l=>l.title==='같은 두 변, 같은 두 각');assert.notDeepEqual(solution(l),solution(l,true));assert.ok(inspect(l,['c2','c1','c0','c3','c4']).ok);assert.equal(inspect(l,['c3','c0','c1','c2','c4']).ok,false);});
+test('Independent premises accept a genuinely different order',()=>{const l=levels.find(l=>l.id==='book-23');assert.notDeepEqual(solution(l),solution(l,true));assert.ok(inspect(l,['c2','c1','c0','c3','c4']).ok);assert.equal(inspect(l,['c3','c0','c1','c2','c4']).ok,false);});
 test('Conclusion-first strategy fails although all proof cards are true',()=>{const l=levels.find(l=>l.id==='book-23');const order=solution(l);assert.equal(inspect(l,[order.at(-1),...order.slice(0,-1)]).kind,'dependency');assert.equal(inspect(l,order).ok,true);});
 test('Three checks have a cost; retry and hint rewards differ',()=>{const l=levels[0];let s=start(l);for(let i=0;i<3;i++)s=check(l,s);assert.equal(s.locked,true);assert.equal(check(l,{...s,order:solution(l)}).won,false);s=start(l);s.order=solution(l);assert.equal(stars(check(l,s)),3);s.hints=1;assert.equal(stars(check(l,s)),2);s.failures=1;assert.equal(stars(check(l,s)),1);});
 test('Move preserves each card once, supports inserting and returning',()=>{let s=start(levels[0],()=>.2);s=moveCard(s,'c0','order');s=moveCard(s,'c1','order',0);assert.deepEqual(s.order,['c1','c0']);s=moveCard(s,'c0','order',0);assert.deepEqual(s.order,['c0','c1']);s=moveCard(s,'c0','pool');assert.deepEqual(s.order,['c1']);assert.equal(new Set([...s.pool,...s.order]).size,levels[0].cards.length);});

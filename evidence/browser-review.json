@@ -1,7 +1,7 @@
 {
   "status": "passed",
-  "checkedAt": "2026-10-30T08:16:56.552Z",
-  "sourceHash": "96d811133f4d95635f5c062a3fc0bf4b6551970834674b04887c02a156d8d792",
+  "checkedAt": "2026-12-17T01:34:22.178Z",
+  "sourceHash": "657e2109ebb89ce24fcabd19965259108e68187c1d4f480f7a8e233bac6da242",
   "screenshots": [
     "evidence/proof-desktop-v2.png",
     "evidence/proof-intro-mobile-v2.png",
@@ -28,7 +28,14 @@
     "evidence/high-mobile.png",
     "evidence/high-phone.png",
     "evidence/high-mobile-win.png",
-    "evidence/high-reward.png"
+    "evidence/high-reward.png",
+    "evidence/proof-review-cube.png",
+    "evidence/proof-review-phone.png",
+    "evidence/proof-review-shelf-390.png",
+    "evidence/proof-review-shelf-1280.png",
+    "evidence/math-alignment-1366.png",
+    "evidence/math-alignment-390.png",
+    "evidence/math-alignment-320.png"
   ],
   "campaign": {
     "roundsPlayed": 34,
@@ -249,21 +256,36 @@
     "scope": "First-visit decision, isolated tutorial initialization, exit/reload and replay. Prior math and assessment browser evidence retained; existing automated suites rerun."
   },
   "highEdition": {
-    "sourceHash": "96d811133f4d95635f5c062a3fc0bf4b6551970834674b04887c02a156d8d792",
-    "checkedAt": "2026-12-16T03:10:12.723Z",
+    "sourceHash": "657e2109ebb89ce24fcabd19965259108e68187c1d4f480f7a8e233bac6da242",
+    "checkedAt": "2026-12-17T01:34:22.178Z",
     "browser": "Chrome",
     "widths": [
       1440,
-      390
+      1280,
+      1024,
+      941,
+      720,
+      700,
+      621,
+      390,
+      360,
+      320
     ],
-    "coverage": "Shelf, actual pointer drag, tap, undo, wrong card and hint, three failures, retry, win, reload, stored note, high subject filters, 176 entries and 1184 mobile text renders. Original assessment files unchanged; previous assessment evidence retained.",
+    "coverage": "Shelf, actual pointer drag, tap, undo, out-of-order step, old draft migration and hint, three failures, retry, win, reload, stored note, high subject filters, 53 high school proofs, 320 mobile text renders and 53 standalone screens. Offline navigation, 34 middle school challenges, tutorial cards and 12 note tasks verified. All cards required. Tested 25 diagrams at widths 320 and 1280 with zoom and close, cube centroid coordinates, all middle school headings and assessment titles on mobile.  Korean/KaTeX baseline review at 1366, 390 and 320px. High and middle standalone replay after CSS update.",
     "screenshots": [
       "evidence/high-shelf.png",
       "evidence/high-play.png",
       "evidence/high-mobile.png",
       "evidence/high-phone.png",
       "evidence/high-mobile-win.png",
-      "evidence/high-reward.png"
+      "evidence/high-reward.png",
+      "evidence/proof-review-cube.png",
+      "evidence/proof-review-phone.png",
+      "evidence/proof-review-shelf-390.png",
+      "evidence/proof-review-shelf-1280.png",
+      "evidence/math-alignment-1366.png",
+      "evidence/math-alignment-390.png",
+      "evidence/math-alignment-320.png"
     ]
   }
 }

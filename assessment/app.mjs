@@ -12,12 +12,12 @@ let data={log:[],drafts:{},current:tasks[0].id,review:''};try{data={...data,...J
 let task=tasks.find(t=>t.id===data.current)||tasks[0],state=data.drafts[task.id]||start(task);
 function save(){data.current=task.id;data.drafts[task.id]=state;try{localStorage.setItem(key,JSON.stringify(data));}catch{$('#result').textContent='저장 공간을 확인해 주세요.';}}
 function paint(){
- $('#title').textContent=task.title;$('#question').innerHTML=problemHtml(task);$('#note-figure').innerHTML=figure(task);
- $('#note-nav').innerHTML=tasks.map((t,i)=>'<button data-task="'+t.id+'" class="'+(t.id===task.id?'selected':'')+'">'+(i+1)+'. '+t.title+'</button>').join('');
+ $('#title').innerHTML=mathHtml(task.title);$('#question').innerHTML=problemHtml(task);$('#note-figure').innerHTML=figure(task);
+ $('#note-nav').innerHTML=tasks.map((t,i)=>'<button data-task="'+t.id+'" class="'+(t.id===task.id?'selected':'')+'">'+(i+1)+'. '+mathHtml(t.title)+'</button>').join('');
  renderBoard({level:task,state,onMove:(id,to,index)=>{state=moveCard(state,id,to,index);save();paint();}});
  $('#explanation').value=state.explanation||'';$('#review').value=data.review;
  $('#report').innerHTML=report(data.log,Object.keys(labels)).map(r=>'<div class="record-row"><strong>'+labels[r.code]+'</strong> · '+r.status+' ('+r.independent+'/2) · '+r.explanation+'</div>').join('');
- $('#history').innerHTML=data.log.slice().reverse().map(r=>'<div class="record-row">'+esc(tasks.find(t=>t.id===r.taskId)?.title||'')+' · '+(r.event==='hint'?'도움말 사용':(r.correct?'순서 맞음':'다시 살펴보기')+' · '+(r.first?'첫 응답':'다시 시도')+(r.assisted?' · 도움 사용':'')+'<p>'+esc(r.explanation||'')+'</p><small>'+r.order.map(id=>mathHtml(tasks.find(t=>t.id===r.taskId).cards.find(c=>c.id===id)?.text||id)).join(' → ')+'</small>')+'</div>').join('')||'<p>아직 기록이 없어요.</p>';
+ $('#history').innerHTML=data.log.slice().reverse().map(r=>'<div class="record-row">'+mathHtml(tasks.find(t=>t.id===r.taskId)?.title||'')+' · '+(r.event==='hint'?'도움말 사용':(r.correct?'순서 맞음':'다시 살펴보기')+' · '+(r.first?'첫 응답':'다시 시도')+(r.assisted?' · 도움 사용':'')+'<p>'+esc(r.explanation||'')+'</p><small>'+r.order.map(id=>mathHtml(tasks.find(t=>t.id===r.taskId).cards.find(c=>c.id===id)?.text||id)).join(' → ')+'</small>')+'</div>').join('')||'<p>아직 기록이 없어요.</p>';
 }
 document.addEventListener('click',e=>{
  const t=e.target.closest('[data-task]');if(t){save();task=tasks.find(x=>x.id===t.dataset.task);state=data.drafts[task.id]||start(task);$('#result').textContent='새로운 상황에서 근거를 이어 보세요.';save();paint();}

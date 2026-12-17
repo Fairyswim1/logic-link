@@ -1,10 +1,33 @@
-import {books,subjects,units,sourceText} from './books.mjs'
+import {books,subjects,units} from './books.mjs'
 import {start,moveCard,check,nextHint,stars,inspect} from '../engine.mjs'
 import {mathHtml,escapeHtml} from '../math-text.mjs'
 import {createProofBoard} from '../dnd-board.mjs'
 import {bindSoundControls} from '../sound.mjs'
 
+import {mountProofFigure} from './diagrams.mjs'
+const drawFigure=mountProofFigure()
 const $=selector=>document.querySelector(selector)
+// Measure unscaled KaTeX after layout and font load. Scale only expressions wider
+// than the entire text column. Ordinary expressions wrap between Korean phrases.
+export function fitMath(root=document){
+ const spans=[...root.querySelectorAll('.inline-math')].filter(el=>el.offsetWidth)
+ for(const el of spans)el.style.removeProperty('--fit')
+ const sizes=spans.map(el=>{
+  const parent=el.parentElement, style=getComputedStyle(parent)
+  const space=parent.clientWidth-parseFloat(style.paddingLeft)-parseFloat(style.paddingRight)-3
+  const width=el.getBoundingClientRect().width
+  return space>0&&width>space?Math.max(.1,space/width*.992):1
+ })
+ spans.forEach((el,i)=>{if(sizes[i]<1)el.style.setProperty('--fit',sizes[i]+'em')})
+}
+let scheduled=0
+function queueFit(){
+ cancelAnimationFrame(scheduled)
+ scheduled=requestAnimationFrame(()=>fitMath())
+}
+window.addEventListener('resize',queueFit)
+document.fonts.ready.then(queueFit)
+document.fonts.addEventListener('loadingdone',queueFit)
 const sound=bindSoundControls('logic-link:high:sound')
 const board=createProofBoard($('#proof-board'))
 const storage='logic-link:high:1'
@@ -17,9 +40,18 @@ function save(){
  try{localStorage.setItem(storage,JSON.stringify(db))}
  catch{$('#storage').hidden=false}
 }
-function navigate(changes,replace=false){
+const local=location.protocol==='file:'
+const readParams=()=>new URLSearchParams(local?location.hash.slice(1):location.search)
+function address(changes){
+ const params=readParams()
+ for(const [key,v] of Object.entries(changes))v?params.set(key,v):params.delete(key)
  const url=new URL(location.href)
- for(const [key,v] of Object.entries(changes))v?url.searchParams.set(key,v):url.searchParams.delete(key)
+ if(local)url.hash=params.toString()
+ else url.search=params.toString()
+ return url
+}
+function navigate(changes,replace=false){
+ const url=address(changes)
  if(url.href!==location.href)history[replace?'replaceState':'pushState']({},'',url)
 }
 const byId=id=>books.find(b=>b.id===id)
@@ -34,10 +66,11 @@ function shelf(){
  route()
 }
 $('#library').onclick=$('#back').onclick=shelf
-$('#clear').onclick=()=>{history.pushState({},'',location.pathname);route()}
-const filters=['unit','pub','status','query']
+$('#clear').onclick=()=>{navigate({book:null,course:null,unit:null,query:null,method:null,status:null});route()}
+for(const method of new Set(books.map(b=>b.method)))$('#method').add(new Option(method,method))
+const filters=['unit','method','status','query']
 function filterControls(){
- const p=new URLSearchParams(location.search)
+ const p=readParams()
  const course=subjects[p.get('course')]?p.get('course'):''
  const ids=Object.keys(units).filter(id=>id.startsWith(course))
  const unit=ids.includes(p.get('unit'))?p.get('unit'):''
@@ -51,20 +84,21 @@ function filterControls(){
   button.innerHTML=name+' <small>'+group.filter(best).length+'/'+group.length+'</small>'
   button.setAttribute('aria-pressed',String(key===course))
   button.dataset.subject=key
-  button.onclick=()=>{navigate({course:key,unit:null,query:null,pub:null});route()}
+  button.onclick=()=>{navigate({course:key,unit:null,query:null,method:null});route()}
   menu.append(button)
  }
 }
 function list(){
- const params=new URLSearchParams(location.search)
+ queueFit()
+ const params=readParams()
  const course=params.get('course')
- const unit=$('#unit').value,pub=$('#pub').value,status=$('#status').value
+ const unit=$('#unit').value,method=$('#method').value,status=$('#status').value
  const words=$('#query').value.toLowerCase().trim().split(/\s+/)
  filtered=books.filter(b=>{
   if(Object.hasOwn(subjects,course)&&course!==b.course||unit&&b.unit!==unit)return false
-  if(pub&&!b.sources.some(s=>s.publisher===pub))return false
+  if(method&&method!==b.method)return false
   if(status==='복원 완료'&&!best(b)||status==='미완성'&&best(b)||status==='다시 도전'&&!(db.records[b.id]?.mistakes||db.records[b.id]?.hints))return false
-  const text=[b.title,b.subject,b.problem,b.chapter,sourceText(b)].join(' ').toLowerCase()
+  const text=[b.title,b.subject,b.goal,b.problem,b.chapter,b.method].join(' ').toLowerCase()
   return words.every(word=>text.includes(word))
  })
  const done=books.filter(best).length
@@ -76,7 +110,7 @@ function list(){
  const target=recent||filtered.find(b=>!best(b))||filtered[0]
  $('#continue').hidden=!target
  if(target){
-  $('#continue').textContent=(recent?'이어서 풀기':best(target)?'다시 풀기':'시작하기')+'  ›  '+target.title
+  $('#continue').textContent=(recent?'이어서 풀기':best(target)?'다시 풀기':'첫 증명 시작하기')+'  ›'
   $('#continue').onclick=()=>open(target)
  }
  $('#count').textContent=(units[unit]||subjects[course]||'전체 서고')+' · '+filtered.length+'편'
@@ -85,12 +119,11 @@ function list(){
   const a=document.createElement('a')
   a.className='volume'+(best(b)?' restored':'')
   a.dataset.book=b.id
-  const url=new URL(location.href)
-  url.searchParams.set('book',b.id)
+  const url=address({book:b.id})
   a.href=url
-  const mark=best(b)?'★'.repeat(best(b)):(db.drafts[b.id]?'진행 중':(b.cards.length-2)+'단계')
-  a.innerHTML='<div><span>'+b.subject+' · '+b.chapter+'</span><b>'+mark+'</b></div><h3>'+escapeHtml(b.title)+'</h3><small>'+sourceText(b)+'</small><i aria-hidden="true">›</i>'
-  a.title=b.problem.replaceAll('@','')
+  const mark=best(b)?'★'.repeat(best(b)):(db.drafts[b.id]?'진행 중':b.cards.length+'단계')
+  a.innerHTML='<div><span>'+b.subject+' · '+b.chapter+'</span><b>'+mark+'</b></div><h3><span>'+mathHtml(b.goal)+'</span></h3><small>'+escapeHtml(b.title)+' · '+b.method+'</small><i aria-hidden="true">›</i>'
+  a.setAttribute('aria-label',b.title+' · '+b.method)
   a.onclick=e=>{
    if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return
    e.preventDefault()
@@ -108,26 +141,34 @@ for(const id of filters){
   list()
  }
 }
-function validDraft(d){
- if(!d||!Array.isArray(d.pool)||!Array.isArray(d.order))return false
- const ids=[...d.pool,...d.order]
- return ids.length===book.cards.length&&new Set(ids).size===ids.length&&book.cards.every(c=>ids.includes(c.id))&&(!d.won||inspect(book,d.order).ok)
+function restoreDraft(d){
+ if(!d||!Array.isArray(d.pool)||!Array.isArray(d.order))return start(book)
+ // Earlier saves may contain two retired cards, even in a submitted order.
+ const keep=id=>id!=='x'&&id!=='y'
+ const pool=d.pool.filter(keep),order=d.order.filter(keep)
+ const ids=[...pool,...order]
+ if(ids.length!==book.cards.length||new Set(ids).size!==ids.length||
+    !book.cards.every(c=>ids.includes(c.id))||(d.won&&!inspect(book,order).ok))return start(book)
+ let feedback=d.feedback
+ if(feedback?.kind==='hint')feedback={kind:'hint',message:nextHint(book,order)}
+ else if(feedback?.kind==='invalid')feedback=null
+ return {...d,pool,order,feedback}
 }
 function route(){
  filterControls()
  list()
- book=byId(new URLSearchParams(location.search).get('book'))
+ book=byId(readParams().get('book'))
+ drawFigure(book)
  $('#game').hidden=!book
  $('#shelf').hidden=!!book
  $('#library').hidden=!book
  document.title=(book?book.title:'고등학교 증명 서고')+' · 로직 링크'
  if(!book){scrollTo(0,history.state?.scroll||0);return}
- const draft=db.drafts[book.id]
- state=validDraft(draft)?draft:start(book)
+ state=restoreDraft(db.drafts[book.id])
  db.recent=book.id
  historyStack=[]
- $('#tag').textContent=[book.subject,book.chapter,sourceText(book)].join('  /  ')
- $('#title').textContent=book.title
+ $('#tag').textContent=[book.subject,book.chapter,book.title,book.method].join(' · ')
+ $('#title').innerHTML=mathHtml(book.goal)
  $('#problem').innerHTML=mathHtml(book.problem)
  $('#note').value=db.records[book.id]?.note||''
  $('#tutorial').hidden=books.some(best)
@@ -135,15 +176,16 @@ function route(){
  scrollTo(0,0)
 }
 function paint(){
+ queueFit()
  db.drafts[book.id]=state
  save()
  board({level:book,state,onMove:move})
  const note=document.querySelector('#pool-panel .board-note')
- if(note)note.textContent='눌러서 선택하거나 왼쪽으로 끌어 놓으세요 · 함정 2장'
- const count=book.cards.length-2
+ if(note)note.textContent='카드를 누르거나 끌어서 옮기세요.'
+ const count=book.cards.length
  $('#lives').textContent=state.won?'★'.repeat(stars(state)):'남은 기회 '+(3-state.failures)
  $('#attempts').textContent='근거 '+state.order.length+' / '+count+'장　·　힌트 '+state.hints+'회'
- $('#feedback').innerHTML=mathHtml(state.feedback?.message||'근거를 순서대로 골라 보세요.')
+ $('#feedback').innerHTML=mathHtml(state.feedback?.message||'모든 카드를 증명 순서대로 놓으세요.')
  $('#feedback').className=state.feedback?.kind||''
  $('#hint').disabled=state.locked
  $('#undo').disabled=!historyStack.length||state.locked

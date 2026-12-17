@@ -55,7 +55,8 @@ body{word-break:keep-all}.card-text{word-break:normal}@media(min-width:1051px){.
 .shelf-legend span::before{content:"";display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:middle}
 .before-key::before{background:#8a9b9d}.after-key::before{background:#60d6b5}
 .card-text{color:#102d2c!important;font-weight:600;line-height:1.85}
-.inline-math{color:inherit;white-space:normal}.inline-math .katex{font-size:1.08em;white-space:normal;text-rendering:optimizeLegibility}
+/* Match the KaTeX baseline to the optical center of Gowun Dodum. */
+.inline-math{vertical-align:.08em;color:inherit;white-space:normal}.inline-math .katex{font-size:1.08em;white-space:normal;text-rendering:optimizeLegibility}
 .card-text .katex{color:#0b2625}
 .card-text .katex .base{margin-top:2px;margin-bottom:2px}
 #proof-board .card{padding-top:20px;padding-bottom:20px}
@@ -83,3 +84,36 @@ body{word-break:keep-all}.card-text{word-break:normal}@media(min-width:1051px){.
 #grade-navigation{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 22px}#grade-navigation button{text-align:left;padding:12px 18px;background:#103c42e8;border:1px solid #869c8780}#grade-navigation strong{display:block;font:23px var(--head)}#grade-navigation small{display:block;font:14px var(--body);color:#d3ddce;margin-top:4px}#grade-navigation [aria-current="true"]{background:#edd8a1;color:#163e40;border-color:#ffe5a4}#grade-navigation [aria-current="true"] small{color:#355550}#grade-description{color:#f0d393}#chapter-label{font:16px var(--control);color:#efe0b4}
 .music-menu{position:relative;margin:0;padding:0;border:0}.music-menu summary{font:15px var(--control);padding:9px 12px;border:1px solid #91bab275;border-radius:10px;list-style:none}.music-panel{position:absolute;right:0;top:42px;width:290px;z-index:30;background:#0e353b;border:1px solid #c9af70;border-radius:14px;padding:18px;box-shadow:0 12px 30px #00191ccc;display:grid;gap:10px}.music-panel label{font:16px var(--control)}.music-panel select{font:16px var(--body);width:100%;padding:10px;border-radius:8px;background:#f7ebcf;color:#193e40}.music-panel input{width:100%;padding:0;accent-color:#e7ca81}.music-panel p{font-size:13px;margin:0;color:#dce4d3}.music-panel button{min-height:40px}.music-panel output{float:right}.music-menu summary:focus-visible,.music-panel select:focus-visible{outline:3px solid #ffda7b;outline-offset:3px}
 @media(max-width:650px){#grade-navigation{gap:6px;margin-bottom:16px}#grade-navigation button{padding:10px 5px;text-align:center}#grade-navigation strong{font-size:18px}#grade-navigation small{font-size:11px;line-height:1.5}#grade-tabs button{font-size:16px;padding:10px 5px}.music-menu{position:static}.music-panel{right:12px;top:auto;margin-top:7px;width:min(290px,calc(100vw - 24px))}.music-menu summary{font-size:13px;padding:7px 9px}#chapter-label{font-size:13px}}
+
+/* Allow each proposition to wrap between words and complete formulas. */
+.chapterbar>div:first-child,#book-grid .book,#book-grid .book strong{min-width:0;max-width:100%}
+#book-title,#book-grid .book strong,#note-nav button,.notebook #title{word-break:keep-all;line-height:1.5}
+:is(#book-title,#book-grid,.notebook #title,#note-nav) .inline-math{display:inline-block;white-space:nowrap;max-width:100%}
+:is(#book-title,#book-grid,.notebook #title,#note-nav) .katex-html{white-space:nowrap}
+#book-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+#note-nav button{max-width:100%;white-space:normal}
+.notebook .note-mission>div:first-child{container-type:inline-size}
+.notebook #title .inline-math{font-size:min(1em,7.5cqi)}
+#note-nav .inline-math{font-size:min(1em,5.4vw)}
+#book-grid .book{container-type:inline-size}
+#book-grid .book strong{font-size:clamp(15px,7.5cqi,19px);text-wrap:balance}
+#book-grid .book strong .inline-math{font-size:min(1em,7.55cqi)}
+#book-grid .earned:empty{display:none}
+#book-grid .book.is-restored .earned{position:absolute;top:15%;right:14%;font-size:14px}
+#book-grid .book.is-restored{padding-top:49px}
+#book-title .inline-math{font-size:min(1em,6vw)}
+#book-grid .book strong .inline-math+.inline-math{margin-left:.15em}
+@media(max-width:940px){#book-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){
+ .chapterbar{flex-wrap:wrap}
+ .chapterbar>div:first-child{width:100%}
+ .chapterbar .progress-wrap{display:flex;align-items:center;gap:10px;max-width:100%}
+ .chapterbar .progress-wrap progress{width:110px;margin:0}
+ #book-title{font-size:21px}
+ #book-grid{grid-template-columns:minmax(0,1fr)}
+ #book-grid .book{min-height:130px;padding:33px 31px}
+ #library #collection{gap:10px;justify-content:center}
+ #library #collection div{display:flex;align-items:center;text-align:center;flex-direction:column;font-size:11px}
+ #library #collection img{width:30px;height:30px}
+ #library .dialog-head+p{display:none}
+}

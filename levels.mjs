@@ -2,7 +2,7 @@ export const levels=[
   {
     "id": "book-14",
     "grade": 1,
-    "title": "맞꼭지각의 까닭",
+    "title": "맞꼭지각은 서로 같다",
     "unit": "기본 도형",
     "code": "9수03-01",
     "source": [
@@ -49,7 +49,7 @@ export const levels=[
   {
     "id": "book-15",
     "grade": 1,
-    "title": "세 각이 펴지면",
+    "title": "∠A+∠B+∠C=180°",
     "unit": "삼각형의 각",
     "code": "9수03-05",
     "source": [
@@ -98,7 +98,7 @@ export const levels=[
   {
     "id": "book-16",
     "grade": 1,
-    "title": "바깥 각의 비밀",
+    "title": "∠ACD=∠A+∠B",
     "unit": "삼각형의 외각",
     "code": "9수03-05",
     "source": [
@@ -145,7 +145,7 @@ export const levels=[
   {
     "id": "book-17",
     "grade": 1,
-    "title": "다각형을 나누면",
+    "title": "볼록 n각형의 내각의 합은 180°×(n−2)이다",
     "unit": "다각형의 각",
     "code": "9수03-05",
     "source": [
@@ -193,7 +193,7 @@ export const levels=[
   {
     "id": "book-58",
     "grade": 1,
-    "title": "한 바퀴 도는 외각",
+    "title": "볼록 다각형의 외각의 합은 360°이다",
     "unit": "다각형의 각",
     "code": "9수03-05",
     "source": [
@@ -233,7 +233,7 @@ export const levels=[
   {
     "id": "book-59",
     "grade": 1,
-    "title": "엇각이 같은 까닭",
+    "title": "두 직선이 평행하면 엇각의 크기가 같다",
     "unit": "평행선의 성질",
     "code": "9수03-02",
     "source": [
@@ -272,7 +272,7 @@ export const levels=[
   {
     "id": "book-23",
     "grade": 2,
-    "title": "같은 두 변, 같은 두 각",
+    "title": "AB=AC이면 ∠B=∠C",
     "unit": "이등변삼각형",
     "code": "9수03-09",
     "source": [
@@ -326,7 +326,7 @@ export const levels=[
   {
     "id": "book-26",
     "grade": 2,
-    "title": "같은 밑각에서 출발",
+    "title": "∠B=∠C이면 AB=AC",
     "unit": "이등변삼각형의 역",
     "code": "9수03-09",
     "source": [
@@ -382,7 +382,7 @@ export const levels=[
   {
     "id": "book-28",
     "grade": 2,
-    "title": "수직이등분선의 약속",
+    "title": "수직이등분선 위의 점에서 PA=PB",
     "unit": "외심",
     "code": "9수03-10",
     "source": [
@@ -436,7 +436,7 @@ export const levels=[
   {
     "id": "book-29",
     "grade": 2,
-    "title": "세 꼭짓점까지 같은 거리",
+    "title": "두 변의 수직이등분선의 교점에서 OA=OB=OC",
     "unit": "외심",
     "code": "9수03-10",
     "source": [
@@ -483,7 +483,7 @@ export const levels=[
   {
     "id": "book-30",
     "grade": 2,
-    "title": "각의 양쪽까지 같은 거리",
+    "title": "각의 이등분선 위의 점에서 PD=PE",
     "unit": "내심",
     "code": "9수03-10",
     "source": [
@@ -537,7 +537,7 @@ export const levels=[
   {
     "id": "book-31",
     "grade": 2,
-    "title": "세 변에 닿는 원",
+    "title": "두 내각의 이등분선의 교점에서 ID=IE=IF",
     "unit": "내심",
     "code": "9수03-10",
     "source": [
@@ -592,7 +592,7 @@ export const levels=[
   {
     "id": "book-32",
     "grade": 2,
-    "title": "평행한 두 쌍",
+    "title": "평행사변형의 대변의 길이는 같다",
     "unit": "평행사변형",
     "code": "9수03-11",
     "source": [
@@ -646,7 +646,7 @@ export const levels=[
   {
     "id": "book-33",
     "grade": 2,
-    "title": "대각선의 가운데",
+    "title": "평행사변형의 두 대각선은 서로를 이등분한다",
     "unit": "평행사변형",
     "code": "9수03-11",
     "source": [
@@ -700,7 +700,7 @@ export const levels=[
   {
     "id": "book-34",
     "grade": 2,
-    "title": "네 변만으로 평행을",
+    "title": "두 쌍의 대변의 길이가 각각 같으면 평행사변형이다",
     "unit": "평행사변형 조건",
     "code": "9수03-11",
     "source": [
@@ -756,7 +756,7 @@ export const levels=[
   {
     "id": "book-35",
     "grade": 2,
-    "title": "직사각형의 긴 두 선",
+    "title": "직사각형의 두 대각선의 길이는 같다",
     "unit": "직사각형",
     "code": "9수03-11",
     "source": [
@@ -810,7 +810,7 @@ export const levels=[
   {
     "id": "book-36",
     "grade": 2,
-    "title": "마름모의 교차",
+    "title": "마름모의 두 대각선은 서로 수직이다",
     "unit": "마름모",
     "code": "9수03-11",
     "source": [
@@ -864,7 +864,7 @@ export const levels=[
   {
     "id": "book-38",
     "grade": 2,
-    "title": "중점을 잇는 다리",
+    "title": "DE∥BC이고 DE=BC/2",
     "unit": "평행선과 길이의 비",
     "code": "9수03-14",
     "source": [
@@ -919,7 +919,7 @@ export const levels=[
   {
     "id": "book-39",
     "grade": 2,
-    "title": "네 삼각형의 빈자리",
+    "title": "a²+b²=c²",
     "unit": "피타고라스 정리",
     "code": "9수03-15",
     "source": [
@@ -973,7 +973,7 @@ export const levels=[
   {
     "id": "book-47",
     "grade": 3,
-    "title": "현을 반으로",
+    "title": "OM⊥AB이면 AM=BM",
     "unit": "원의 현",
     "code": "9수03-18",
     "source": [
@@ -1027,7 +1027,7 @@ export const levels=[
   {
     "id": "book-49",
     "grade": 3,
-    "title": "중심에서 같은 거리",
+    "title": "OM=ON이면 AB=CD",
     "unit": "원의 현",
     "code": "9수03-18",
     "source": [
@@ -1082,7 +1082,7 @@ export const levels=[
   {
     "id": "book-50",
     "grade": 3,
-    "title": "바깥 한 점의 두 접선",
+    "title": "한 점에서 원에 그은 두 접선의 길이는 같다",
     "unit": "원의 접선",
     "code": "9수03-18",
     "source": [
@@ -1136,7 +1136,7 @@ export const levels=[
   {
     "id": "book-51",
     "grade": 3,
-    "title": "지름을 지나가는 각",
+    "title": "PB가 지름일 때 ∠AOB=2∠APB",
     "unit": "원주각",
     "code": "9수03-19",
     "source": [
@@ -1183,7 +1183,7 @@ export const levels=[
   {
     "id": "book-52",
     "grade": 3,
-    "title": "원주각을 두 조각으로",
+    "title": "중심이 원주각 안에 있을 때 ∠AOB=2∠APB",
     "unit": "원주각",
     "code": "9수03-19",
     "source": [
@@ -1237,7 +1237,7 @@ export const levels=[
   {
     "id": "book-53",
     "grade": 3,
-    "title": "원주각의 차",
+    "title": "중심이 원주각 밖에 있을 때 ∠AOB=2∠APB",
     "unit": "원주각",
     "code": "9수03-19",
     "source": [
@@ -1291,7 +1291,7 @@ export const levels=[
   {
     "id": "book-54",
     "grade": 3,
-    "title": "같은 호가 건네는 각",
+    "title": "같은 호에 대한 원주각의 크기는 같다",
     "unit": "원주각",
     "code": "9수03-19",
     "source": [
@@ -1330,7 +1330,7 @@ export const levels=[
   {
     "id": "book-55",
     "grade": 3,
-    "title": "지름 위의 직각",
+    "title": "지름에 대한 원주각은 90°이다",
     "unit": "원주각",
     "code": "9수03-19",
     "source": [
@@ -1370,7 +1370,7 @@ export const levels=[
   {
     "id": "book-56",
     "grade": 3,
-    "title": "원 안의 네 꼭짓점",
+    "title": "∠ABC+∠ADC=180°",
     "unit": "원에 내접하는 사각형",
     "code": "9수03-19",
     "source": [
@@ -1417,7 +1417,7 @@ export const levels=[
   {
     "id": "book-63",
     "grade": 3,
-    "title": "같은 현의 거리",
+    "title": "AB=CD이면 OM=ON",
     "unit": "원의 현",
     "code": "9수03-18",
     "source": [
@@ -1465,7 +1465,7 @@ export const levels=[
   {
     "id": "book-64",
     "grade": 3,
-    "title": "접선과 현이 만드는 각",
+    "title": "접선과 현이 이루는 각 ∠BAT=∠BCA",
     "unit": "접선과 원주각",
     "code": "9수03-19",
     "source": [
@@ -1511,7 +1511,7 @@ export const levels=[
   {
     "id": "book-11",
     "grade": 1,
-    "title": "같은 각을 옮기기",
+    "title": "주어진 각과 크기가 같은 각 작도",
     "unit": "기본 작도",
     "code": "9수03-03",
     "source": [
@@ -1559,24 +1559,24 @@ export const levels=[
   {
     "id": "book-12",
     "grade": 1,
-    "title": "세 변으로 삼각형",
+    "title": "세 변의 길이가 주어진 삼각형 작도",
     "unit": "삼각형 작도",
     "code": "9수03-03",
     "source": [
       "fd39356f8ecfda85",
       2
     ],
-    "problem": "변의 길이가 4, 5, 6인 삼각형을 작도하세요.",
+    "problem": "삼각형을 만들 수 있는 세 선분의 길이 a, b, c가 주어졌습니다. BC=a, CA=b, AB=c인 삼각형 ABC를 작도하세요.",
     "cards": [
       {
         "id": "c0",
-        "text": "길이가 6인 선분 BC를 그린다.",
+        "text": "길이가 a인 선분 BC를 그린다.",
         "requires": [],
         "valid": true
       },
       {
         "id": "c1",
-        "text": "B 중심 반지름 4인 원을 그린다.",
+        "text": "B를 중심으로 반지름이 c인 원을 그린다.",
         "requires": [
           "c0"
         ],
@@ -1584,7 +1584,7 @@ export const levels=[
       },
       {
         "id": "c2",
-        "text": "C 중심 반지름 5인 원을 그린다.",
+        "text": "C를 중심으로 반지름이 b인 원을 그린다.",
         "requires": [
           "c0"
         ],
@@ -1616,24 +1616,24 @@ export const levels=[
   {
     "id": "book-13",
     "grade": 1,
-    "title": "두 변 사이의 각",
+    "title": "두 변의 길이와 끼인각이 주어진 삼각형 작도",
     "unit": "삼각형 작도",
     "code": "9수03-03",
     "source": [
       "fd39356f8ecfda85",
       3
     ],
-    "problem": "AB=5, AC=4, ∠BAC=60°인 삼각형을 작도하세요.",
+    "problem": "두 선분의 길이 b, c와 그 끼인각 α가 주어졌습니다. AB=c, AC=b, ∠BAC=α인 삼각형 ABC를 작도하세요.",
     "cards": [
       {
         "id": "c0",
-        "text": "길이 5인 선분 AB를 그린다.",
+        "text": "길이가 c인 선분 AB를 그린다.",
         "requires": [],
         "valid": true
       },
       {
         "id": "c1",
-        "text": "A에서 AB와 60°를 이루는 반직선을 작도한다.",
+        "text": "A에서 AB와 크기가 α인 각을 이루는 반직선을 작도한다.",
         "requires": [
           "c0"
         ],
@@ -1641,7 +1641,7 @@ export const levels=[
       },
       {
         "id": "c2",
-        "text": "그 반직선 위에 AC=4인 C를 정한다.",
+        "text": "그 반직선 위에 AC=b인 점 C를 잡는다.",
         "requires": [
           "c1"
         ],
@@ -1664,7 +1664,7 @@ export const levels=[
   {
     "id": "book-57",
     "grade": 1,
-    "title": "한 변과 양 끝의 각",
+    "title": "한 변의 길이와 양 끝 각이 주어진 삼각형 작도",
     "unit": "삼각형 작도",
     "code": "9수03-03",
     "source": [
@@ -1723,7 +1723,7 @@ export const chapters=[{"grade":1,"name":"새싹 서가","reward":"길잡이 책
 export const practice={
   "id": "practice-proof",
   "grade": 1,
-  "title": "맞꼭지각은 왜 같을까?",
+  "title": "맞꼭지각 α와 γ는 같다",
   "unit": "증명 연습",
   "kind": "proof",
   "code": null,

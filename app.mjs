@@ -24,10 +24,10 @@ if(!ctx.practice)restore();
 function paint(){
  $('#grade-navigation').innerHTML=chapters.map(c=>'<button data-open-grade="'+c.grade+'" aria-current="'+(level.grade===c.grade?'true':'false')+'"><strong>중학교 '+c.grade+'학년</strong><small>'+gradeTopics[c.grade]+'</small></button>').join('');
  $('#chapter-label').textContent=ctx.practice?'같이 해보는 연습':('중학교 '+level.grade+'학년 · '+(level.kind==='construction'?'작도':'증명')+' · '+chapters.find(c=>c.grade===level.grade).name+' · '+level.unit);
- $('#book-title').textContent=level.title;$('.guide small').textContent=level.kind==='construction'?'자와 컴퍼스를 쓰는 순서를 이어요.':'왜 그런지, 이유를 이어 가요.';$('#problem').innerHTML=problemHtml(level);$('#figure').innerHTML=figure(level);
+ $('#book-title').innerHTML=mathHtml(level.title);$('.guide small').textContent=level.kind==='construction'?'자와 컴퍼스를 쓰는 순서를 이어요.':'왜 그런지, 이유를 이어 가요.';$('#problem').innerHTML=problemHtml(level);$('#figure').innerHTML=figure(level);
  renderBoard({level,state,onMove:move});
- $('#attempts').textContent=state.won?'복원 완료 · '+'★'.repeat(stars(state)):state.locked?'이번 책은 잠시 닫혔어요':'남은 확인 '+(3-state.failures)+'번 · 필요한 카드 '+level.goal+'장';
- $('#feedback').innerHTML=mathHtml(state.feedback?.message||(level.kind==='construction'?'카드를 끌어 놓아 작도 순서를 맞춰 주세요.':'카드를 끌어 놓아 근거에서 결론까지 이어 주세요.'));
+ $('#attempts').textContent=state.won?'복원 완료 · '+'★'.repeat(stars(state)):state.locked?'이번 책은 잠시 닫혔어요':'남은 확인 '+(3-state.failures)+'번 · 카드 '+state.order.length+' / '+level.cards.length+'장';
+ $('#feedback').innerHTML=mathHtml(state.feedback?.message||(level.kind==='construction'?'모든 카드를 작도 순서대로 놓으세요.':'모든 카드를 사용해 근거부터 결론까지 이어 주세요.'));
  $('#check').disabled=state.won||state.locked;$('#hint').disabled=state.won||state.locked;$('#reset').textContent=state.locked?'다시 도전':'다시 놓기';
  const completed=Object.keys(save.completed).filter(id=>levels.some(l=>l.id===id)).length;
  $('#progress-label').textContent='복원한 책 '+completed+' / '+levels.length;$('#progress').max=levels.length;$('#progress').value=completed;
@@ -64,7 +64,7 @@ function paintLibrary(){
  $('#grade-tabs').innerHTML=chapters.map(c=>'<button '+(libraryKind==='construction'&&c.grade!==1?'disabled ':'')+'data-grade="'+c.grade+'" aria-pressed="'+(libraryGrade===c.grade)+'" class="'+(libraryGrade===c.grade?'selected':'')+'">중학교 '+c.grade+'학년</button>').join('');
  $('#collection').innerHTML=chapters.map(c=>{const earned=levels.filter(l=>l.grade===c.grade).every(l=>save.completed[l.id]);return '<div><img src="assets/reward.png" class="'+(earned?'':'locked-medal')+'" alt="'+c.reward+(earned?' 획득':' 미획득')+'"><small>'+c.reward+'</small></div>';}).join('');
  const search=$('#search').value.trim();
- $('#book-grid').innerHTML=levels.filter(l=>l.kind===libraryKind&&l.grade===libraryGrade&&(!search||(l.title+' '+l.unit+' '+l.problem).includes(search))).map(l=>'<button class="book '+(save.completed[l.id]?'is-restored':'is-unrestored')+'" aria-label="'+esc(l.title)+(save.completed[l.id]?' · 복원 완료':' · 복원 전')+'" data-book="'+l.id+'"><strong>'+esc(l.title)+'</strong><small>'+esc(l.unit)+'</small><small class="earned" aria-hidden="true">'+(save.completed[l.id]?'✓ '+'★'.repeat(save.completed[l.id]):'')+'</small></button>').join('')||'<p>찾는 책이 없어요. 다른 단원 이름으로 찾아보세요.</p>';
+ $('#book-grid').innerHTML=levels.filter(l=>l.kind===libraryKind&&l.grade===libraryGrade&&(!search||(l.title+' '+l.unit+' '+l.problem).includes(search))).map(l=>'<button class="book '+(save.completed[l.id]?'is-restored':'is-unrestored')+'" aria-label="'+esc(l.title)+(save.completed[l.id]?' · 복원 완료':' · 복원 전')+'" data-book="'+l.id+'"><strong>'+mathHtml(l.title)+'</strong><small>'+esc(l.unit)+'</small><small class="earned" aria-hidden="true">'+(save.completed[l.id]?'✓ '+'★'.repeat(save.completed[l.id]):'')+'</small></button>').join('')||'<p>찾는 책이 없어요. 다른 단원 이름으로 찾아보세요.</p>';
 }
 function openLibrary(){paintLibrary();$('#library').showModal();}
 $('#library-open').onclick=openLibrary;$('#library-close').onclick=()=>$('#library').close();$('#search').oninput=paintLibrary;

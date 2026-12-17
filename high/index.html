@@ -29,9 +29,9 @@
  <div id="subjects" role="group" aria-label="과목"></div>
  <div class="filters">
   <select id="unit" aria-label="단원"></select>
-  <select id="pub" aria-label="출판사"><option value="">모든 출판사</option><option>미래엔</option><option>비상교육</option></select>
+  <select id="method" aria-label="증명 방법"><option value="">모든 증명 방법</option></select>
   <select id="status" aria-label="진행 상태"><option value="">전체 진행</option><option>미완성</option><option>복원 완료</option><option>다시 도전</option></select>
-  <input id="query" type="search" maxlength="80" placeholder="제목, 개념, 쪽수로 검색" aria-label="제목, 개념, 쪽수로 검색">
+  <input id="query" type="search" maxlength="80" placeholder="식, 개념, 증명 방법 검색" aria-label="식, 개념, 증명 방법 검색">
  </div>
  <div class="shelf-head"><h2 id="count" aria-live="polite"></h2><button id="clear">필터 초기화</button></div>
  <div id="books"></div>
@@ -41,9 +41,13 @@
  <div class="titlebar"><button id="back">‹ 서고</button><span id="tag"></span><span id="lives"></span></div>
  <div class="mission-high">
   <div><h2 id="title"></h2><div id="problem"></div></div>
+  <button type="button" id="diagram" hidden aria-label="그림 크게 보기" aria-haspopup="dialog"></button>
   <img src="../assets/guide.png" alt="">
  </div>
- <div id="tutorial">먼저 보관함에서 맞는 카드를 눌러 보세요. 카드를 끌어 순서를 바꾸고, 잘못 고른 카드는 눌러 돌려보내세요. <b>함정은 2장</b>입니다.</div>
+ <dialog id="diagram-dialog" aria-label="증명 그림 크게 보기">
+  <div><button type="button" autofocus>닫기 ×</button><figure></figure></div>
+ </dialog>
+ <div id="tutorial"><b>모든 카드를 한 번씩 사용하세요.</b> 카드를 누르면 옮겨지고, 끌어서 순서를 바꿀 수 있어요.</div>
  <div id="proof-board"></div>
  <div class="dock">
   <div><small id="attempts"></small><div id="feedback" aria-live="polite"></div></div>

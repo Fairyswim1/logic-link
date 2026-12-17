@@ -1,7 +1,7 @@
 {
   "status": "passed",
-  "checkedAt": "2026-12-17T01:34:22.178Z",
-  "sourceHash": "657e2109ebb89ce24fcabd19965259108e68187c1d4f480f7a8e233bac6da242",
+  "checkedAt": "2026-12-17T01:36:48.976Z",
+  "sourceHash": "79c8097af71210e41f5be82ddc8eeeffb6100fadeba37b5cc5f6884e152949a9",
   "screenshots": [
     "evidence/proof-desktop-v2.png",
     "evidence/proof-intro-mobile-v2.png",
@@ -256,7 +256,7 @@
     "scope": "First-visit decision, isolated tutorial initialization, exit/reload and replay. Prior math and assessment browser evidence retained; existing automated suites rerun."
   },
   "highEdition": {
-    "sourceHash": "657e2109ebb89ce24fcabd19965259108e68187c1d4f480f7a8e233bac6da242",
+    "sourceHash": "79c8097af71210e41f5be82ddc8eeeffb6100fadeba37b5cc5f6884e152949a9",
     "checkedAt": "2026-12-17T01:34:22.178Z",
     "browser": "Chrome",
     "widths": [
@@ -287,5 +287,11 @@
       "evidence/math-alignment-390.png",
       "evidence/math-alignment-320.png"
     ]
+  },
+  "guidedPracticeReview": {
+    "sourceHash": "79c8097af71210e41f5be82ddc8eeeffb6100fadeba37b5cc5f6884e152949a9",
+    "checkedAt": "2026-12-17T01:36:48.976Z",
+    "browser": "Chrome",
+    "coverage": "Merged 17e0df1. Dragged all three practice cards, confirmed automatic progression through four steps and entry to the first proof. Also verified skip, 34 middle entries and 12 notebook tasks."
   }
 }
